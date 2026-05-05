@@ -1,0 +1,51 @@
+---
+title: "Chapter 1: Performance Summary"
+---
+
+This report presents the annual sales performance results for fiscal year 2023.
+Data was extracted from the Acme Corp CRM and ERP systems and covers three
+sales regions: North, South, and Central.
+
+## Key Metrics at a Glance
+
+| Metric | FY 2023 |
+|--------|---------|
+| Total Revenue | **€3.1M** |
+| YoY Revenue Growth | **+8%** |
+| Total Deals Closed | 214 |
+| Average Deal Size | €14,500 |
+| Win Rate | 32% |
+| Regions Covered | 3 (North, South, Central) |
+
+## Regional Overview
+
+| Region | Revenue | Share | YoY Growth |
+|--------|---------|-------|------------|
+| North | €1.4M | 45% | +14% |
+| South | €0.9M | 29% | +4% |
+| Central | €0.8M | 26% | +5% |
+
+The North region was the strongest performer in FY 2023, benefiting from
+three large enterprise deals closed in Q3.
+
+## Highlights
+
+- **Enterprise segment** drove 61% of total revenue despite representing only
+  18% of deal volume — consistent with prior internal benchmarks [@sales-acme-2023].
+- Win rate of 32% is in line with industry averages for the SaaS mid-market
+  space, though below the internal target of 38%.
+- Average deal size of €14,500 represents an increase of €1,200 over the
+  FY 2022 result.
+
+## How to Navigate This Report
+
+- **Chapter 2** describes data sources and analytical methodology.
+- **Chapter 3** presents detailed regional and segment findings.
+- The **Appendix** provides field definitions, the SQL extraction query, and
+  a revenue reconciliation table.
+- The **References** page lists all cited works.
+
+::: {.callout-note}
+This is version 1 of the Sales Performance Report (October 2023).
+A newer version covering FY 2024 is available — see the version selector above.
+:::

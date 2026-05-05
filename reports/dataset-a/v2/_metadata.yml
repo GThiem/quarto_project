@@ -1,0 +1,17 @@
+# Version-level metadata for Dataset A — v2 (2024, latest).
+# Overrides dataset-level metadata for all 5 pages in this directory.
+sidebar: dataset-a-v2
+
+date: 2024-11-20
+date-format: "MMMM YYYY"
+version: "v2"
+version-label: "Version 2 (November 2024) — Latest"
+
+bibliography: ../dataset-a.bib
+suppress-bibliography: true   # Bibliography list rendered only in references.qmd
+
+format:
+  html:
+    include-in-header:
+      - text: |
+          <meta name="report-version-data" content='{"dataset":"dataset-a","datasetName":"Customer Satisfaction","versions":["v1","v2"],"current":"v2","latest":"v2"}'>

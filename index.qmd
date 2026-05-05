@@ -1,0 +1,57 @@
+---
+title: "Data Reports Portal"
+sidebar: main
+---
+
+Welcome to the Data Reports Portal. Select a report below to open the latest version.
+
+## Available Reports
+
+::::: {.grid}
+
+:::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100}
+::: {.card-body}
+### Dataset A — Customer Satisfaction
+
+Annual analysis of customer satisfaction across all segments.
+Covers NPS trends, driver analysis, and segment-level findings based on
+our quarterly survey programme.
+
+- **Latest version:** v2 (November 2024)
+- **Coverage:** All customer tiers, 820 respondents
+- **Frequency:** Annual
+
+[Open Report →](reports/dataset-a/v2/chapter-1.qmd){.btn .btn-primary}
+
+*[View older version (v1)](reports/dataset-a/v1/chapter-1.qmd)*
+:::
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100}
+::: {.card-body}
+### Dataset B — Sales Performance
+
+Quarterly sales performance analysis covering revenue trends,
+pipeline conversion, and regional breakdowns from the CRM/ERP system.
+
+- **Latest version:** v2 (December 2024)
+- **Coverage:** 5 regions, full fiscal year 2024
+- **Frequency:** Annual
+
+[Open Report →](reports/dataset-b/v2/chapter-1.qmd){.btn .btn-primary}
+
+*[View older version (v1)](reports/dataset-b/v1/chapter-1.qmd)*
+:::
+:::
+::::
+
+:::::
+
+---
+
+## Other Documents
+
+- [Site Usage Guide](docs/example-doc.qmd) — How to navigate and extend this portal

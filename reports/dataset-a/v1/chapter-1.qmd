@@ -1,0 +1,43 @@
+---
+title: "Chapter 1: Executive Overview"
+---
+
+This report presents the results of the 2023 Annual Customer Satisfaction Survey
+conducted across all Acme Corp customer segments. The survey was fielded in
+October–November 2023 and forms the first version of this annual reporting series.
+
+## Key Metrics at a Glance
+
+| Metric | 2023 Value |
+|--------|------------|
+| Net Promoter Score (NPS) | **48** |
+| Overall Satisfaction (mean, 1–5 scale) | **3.9** |
+| Response Rate | 62% |
+| Total Respondents | 500 |
+| Customer Segments Covered | 3 (Premium, Standard, Basic) |
+
+## Programme Objectives
+
+The Customer Satisfaction Survey Programme has three primary objectives:
+
+1. **Measure** overall satisfaction and NPS across customer tiers.
+2. **Identify** the key drivers of satisfaction and dissatisfaction.
+3. **Track** year-over-year trends to inform product and service decisions.
+
+## NPS Interpretation
+
+An NPS of 48 places Acme Corp in the *Good* category for the software-as-a-service
+sector, where benchmarks typically range from 30 to 65 [@reichheld-2003]. Promoters
+(score 9–10) represent 60% of respondents, with Detractors (0–6) at 12%.
+
+## How to Navigate This Report
+
+- **Chapter 2** describes the survey methodology and sampling approach.
+- **Chapter 3** presents the full findings including segment and driver analysis.
+- The **Appendix** contains the survey instrument and full frequency tables.
+- The **References** page lists all cited works.
+
+::: {.callout-note}
+This is version 1 of the Customer Satisfaction Report (December 2023).
+A newer version is available — see the version selector above.
+:::

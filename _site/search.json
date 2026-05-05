@@ -1,0 +1,1268 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Data Reports Portal",
+    "section": "",
+    "text": "Welcome to the Data Reports Portal. Select a report below to open the latest version.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#available-reports",
+    "href": "index.html#available-reports",
+    "title": "Data Reports Portal",
+    "section": "Available Reports",
+    "text": "Available Reports\n\n\n\n\nDataset A — Customer Satisfaction\nAnnual analysis of customer satisfaction across all segments. Covers NPS trends, driver analysis, and segment-level findings based on our quarterly survey programme.\n\nLatest version: v2 (November 2024)\nCoverage: All customer tiers, 820 respondents\nFrequency: Annual\n\nOpen Report →\nView older version (v1)\n\n\n\n\n\n\nDataset B — Sales Performance\nQuarterly sales performance analysis covering revenue trends, pipeline conversion, and regional breakdowns from the CRM/ERP system.\n\nLatest version: v2 (December 2024)\nCoverage: 5 regions, full fiscal year 2024\nFrequency: Annual\n\nOpen Report →\nView older version (v1)",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#other-documents",
+    "href": "index.html#other-documents",
+    "title": "Data Reports Portal",
+    "section": "Other Documents",
+    "text": "Other Documents\n\nSite Usage Guide — How to navigate and extend this portal",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-3.html",
+    "href": "reports/dataset-a/v1/chapter-3.html",
+    "title": "Chapter 3: Key Findings",
+    "section": "",
+    "text": "The mean overall satisfaction score in 2023 was 3.9 out of 5. Premium-tier customers reported notably higher satisfaction (4.3) than Standard (3.8) and Basic (3.6) tier customers.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-3.html#overall-satisfaction",
+    "href": "reports/dataset-a/v1/chapter-3.html#overall-satisfaction",
+    "title": "Chapter 3: Key Findings",
+    "section": "",
+    "text": "The mean overall satisfaction score in 2023 was 3.9 out of 5. Premium-tier customers reported notably higher satisfaction (4.3) than Standard (3.8) and Basic (3.6) tier customers.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-3.html#net-promoter-score",
+    "href": "reports/dataset-a/v1/chapter-3.html#net-promoter-score",
+    "title": "Chapter 3: Key Findings",
+    "section": "Net Promoter Score",
+    "text": "Net Promoter Score\nThe 2023 NPS of 48 breaks down as follows:\n\n\n\nCategory\nScore Range\n% of Respondents\n\n\n\n\nPromoters\n9–10\n60%\n\n\nPassives\n7–8\n28%\n\n\nDetractors\n0–6\n12%\n\n\n\nNPS = 60% − 12% = 48",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-3.html#satisfaction-drivers",
+    "href": "reports/dataset-a/v1/chapter-3.html#satisfaction-drivers",
+    "title": "Chapter 3: Key Findings",
+    "section": "Satisfaction Drivers",
+    "text": "Satisfaction Drivers\nRegression analysis identified the following as the strongest drivers of overall satisfaction:\n\nProduct reliability (β = 0.42) — the single most important driver.\nCustomer support responsiveness (β = 0.31).\nEase of use (β = 0.28).\nPricing fairness (β = 0.19).\nOnboarding experience (β = 0.14).",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-3.html#areas-for-improvement",
+    "href": "reports/dataset-a/v1/chapter-3.html#areas-for-improvement",
+    "title": "Chapter 3: Key Findings",
+    "section": "Areas for Improvement",
+    "text": "Areas for Improvement\nThe lowest-rated items were:\n\nDelivery/provisioning time (mean: 3.1/5) — cited in 34% of open-text responses.\nBilling clarity (mean: 3.3/5).\nDocumentation quality (mean: 3.4/5).",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-3.html#segment-highlights",
+    "href": "reports/dataset-a/v1/chapter-3.html#segment-highlights",
+    "title": "Chapter 3: Key Findings",
+    "section": "Segment Highlights",
+    "text": "Segment Highlights\nPremium: High satisfaction across all dimensions; primary concern is pricing relative to perceived value.\nStandard: Most price-sensitive segment; satisfaction drops sharply when support wait times exceed expectations.\nBasic: Highest proportion of at-risk customers; onboarding experience is the dominant pain point.\n\n\n\n\n\n\nTip\n\n\n\nSee the Appendix for full frequency tables broken down by segment and region.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-2.html",
+    "href": "reports/dataset-a/v1/chapter-2.html",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "",
+    "text": "The 2023 Customer Satisfaction Survey was designed as a self-administered online questionnaire comprising 22 items. The survey was distributed via email invitation to all active customers with at least three months of account tenure.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-2.html#survey-design",
+    "href": "reports/dataset-a/v1/chapter-2.html#survey-design",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "",
+    "text": "The 2023 Customer Satisfaction Survey was designed as a self-administered online questionnaire comprising 22 items. The survey was distributed via email invitation to all active customers with at least three months of account tenure.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-2.html#sampling-frame",
+    "href": "reports/dataset-a/v1/chapter-2.html#sampling-frame",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "Sampling Frame",
+    "text": "Sampling Frame\nThe sampling frame was drawn from the CRM system as of 1 October 2023. Customers were stratified by segment (Premium, Standard, Basic) and region, then randomly sampled within each stratum to achieve proportional representation.\nTarget sample: 1,000 invitations sent Usable responses: 500 (response rate: 62% after quality checks)\n\n\n\nSegment\nInvitations\nResponses\nRate\n\n\n\n\nPremium\n300\n201\n67%\n\n\nStandard\n500\n215\n43%\n\n\nBasic\n200\n84\n42%",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-2.html#questionnaire-structure",
+    "href": "reports/dataset-a/v1/chapter-2.html#questionnaire-structure",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "Questionnaire Structure",
+    "text": "Questionnaire Structure\nThe instrument comprised four sections (Rea and Parker 2014):\n\nOverall satisfaction — single 5-point Likert item.\nNPS item — standard 0–10 recommend-to-a-friend question.\nDriver items — 15 items covering product quality, support, pricing, onboarding, and delivery.\nOpen text — two optional free-text questions.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-2.html#analytical-approach",
+    "href": "reports/dataset-a/v1/chapter-2.html#analytical-approach",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "Analytical Approach",
+    "text": "Analytical Approach\nResponses were weighted post hoc to correct for differential non-response by segment. NPS was calculated as % Promoters − % Detractors. Driver importance was estimated using a stepwise regression of overall satisfaction on driver items.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-2.html#limitations",
+    "href": "reports/dataset-a/v1/chapter-2.html#limitations",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "Limitations",
+    "text": "Limitations\n\nSelf-selection bias: customers with strong opinions (positive or negative) may be over-represented.\nSingle time-point measurement; longitudinal trends cannot yet be established for this first edition.\nOpen-text responses were not systematically coded for v1; this is planned for v2.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/references.html",
+    "href": "reports/dataset-a/v2/references.html",
+    "title": "References",
+    "section": "",
+    "text": "The following works were cited or consulted in preparing this report.\n\n\n\n\nReferences\n\nAcme Corp Analytics Team. 2023. Customer Satisfaction Annual Report 2023. Internal Report. Acme Corp.\n\n\nRea, Louis M., and Richard A. Parker. 2014. Designing and Conducting Survey Research: A Comprehensive Guide. 4th ed. Jossey-Bass.\n\n\nReichheld, Frederick F. 2003. “The One Number You Need to Grow.” Harvard Business Review 81 (12): 46–54.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "References"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/appendix.html",
+    "href": "reports/dataset-a/v2/appendix.html",
+    "title": "Appendix",
+    "section": "",
+    "text": "The 2024 instrument retained all 22 items from 2023 and added a 5-item demographic block. Changes from v1 are noted where applicable.\nSection 1 — Overall Satisfaction\n\nHow satisfied are you overall with Acme Corp’s products and services? (1 = Very dissatisfied, 5 = Very satisfied)\n\nSection 2 — Net Promoter Score\n\nHow likely are you to recommend Acme Corp to a colleague or peer? (0 = Not at all likely, 10 = Extremely likely)\n\nSection 3 — Driver Items (same 15 items as v1, 1–5 scale)\nSection 4 — Demographics (new in v2)\n\n\n\n#\nItem\nResponse Options\n\n\n\n\nD1\nIndustry sector\n12 categories + Other\n\n\nD2\nCompany size\n&lt;10, 10–49, 50–499, 500–4999, 5000+\n\n\nD3\nYour role\nExecutive, Manager, Individual Contributor, Other\n\n\nD4\nYears as Acme Corp customer\n&lt;1, 1–2, 3–5, 5+\n\n\nD5\nAge group\n18–34, 35–54, 55+",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/appendix.html#a.-survey-instrument",
+    "href": "reports/dataset-a/v2/appendix.html#a.-survey-instrument",
+    "title": "Appendix",
+    "section": "",
+    "text": "The 2024 instrument retained all 22 items from 2023 and added a 5-item demographic block. Changes from v1 are noted where applicable.\nSection 1 — Overall Satisfaction\n\nHow satisfied are you overall with Acme Corp’s products and services? (1 = Very dissatisfied, 5 = Very satisfied)\n\nSection 2 — Net Promoter Score\n\nHow likely are you to recommend Acme Corp to a colleague or peer? (0 = Not at all likely, 10 = Extremely likely)\n\nSection 3 — Driver Items (same 15 items as v1, 1–5 scale)\nSection 4 — Demographics (new in v2)\n\n\n\n#\nItem\nResponse Options\n\n\n\n\nD1\nIndustry sector\n12 categories + Other\n\n\nD2\nCompany size\n&lt;10, 10–49, 50–499, 500–4999, 5000+\n\n\nD3\nYour role\nExecutive, Manager, Individual Contributor, Other\n\n\nD4\nYears as Acme Corp customer\n&lt;1, 1–2, 3–5, 5+\n\n\nD5\nAge group\n18–34, 35–54, 55+",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/appendix.html#b.-full-frequency-tables",
+    "href": "reports/dataset-a/v2/appendix.html#b.-full-frequency-tables",
+    "title": "Appendix",
+    "section": "B. Full Frequency Tables",
+    "text": "B. Full Frequency Tables\n\nOverall Satisfaction by Segment\n\n\n\n\n\n\n\n\n\n\nScore\nPremium (n=318)\nStandard (n=385)\nBasic (n=117)\nTotal (n=820)\n\n\n\n\n5\n46%\n30%\n24%\n34%\n\n\n4\n41%\n42%\n37%\n41%\n\n\n3\n9%\n21%\n27%\n19%\n\n\n2\n3%\n5%\n9%\n5%\n\n\n1\n1%\n2%\n3%\n2%\n\n\nMean\n4.5\n4.1\n3.8\n4.2\n\n\n\n\n\nOverall Satisfaction by Age Group\n\n\n\nScore\n18–34 (n=142)\n35–54 (n=387)\n55+ (n=291)\n\n\n\n\n5\n21%\n36%\n43%\n\n\n4\n38%\n43%\n40%\n\n\n3\n28%\n16%\n13%\n\n\n2\n10%\n4%\n3%\n\n\n1\n3%\n1%\n1%\n\n\nMean\n3.8\n4.3\n4.4",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/appendix.html#c.-open-text-codebook",
+    "href": "reports/dataset-a/v2/appendix.html#c.-open-text-codebook",
+    "title": "Appendix",
+    "section": "C. Open-Text Codebook",
+    "text": "C. Open-Text Codebook\n\n\n\nTheme Code\nDescription\nCount\n\n\n\n\nREL\nPlatform reliability praised\n187\n\n\nSUP\nSupport responsiveness praised\n143\n\n\nPROV\nProvisioning speed requested\n94\n\n\nPRICE\nPricing clarity requested\n81\n\n\nDOC\nDocumentation improvements requested\n76\n\n\nFEAT\nFeature gap mentioned\n63",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/appendix.html#d.-weighting-model-parameters",
+    "href": "reports/dataset-a/v2/appendix.html#d.-weighting-model-parameters",
+    "title": "Appendix",
+    "section": "D. Weighting Model Parameters",
+    "text": "D. Weighting Model Parameters\nPost-stratification weights ranged from 0.78 to 1.31. Effective sample size: 741; design effect: 1.11.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/appendix.html#e.-statistical-tests",
+    "href": "reports/dataset-a/v2/appendix.html#e.-statistical-tests",
+    "title": "Appendix",
+    "section": "E. Statistical Tests",
+    "text": "E. Statistical Tests\nYear-over-year comparisons of means used independent-samples t-tests. All reported improvements (NPS, overall satisfaction) are significant at p &lt; 0.01. Demographic subgroup analyses used one-way ANOVA with Bonferroni correction for multiple comparisons.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-1.html",
+    "href": "reports/dataset-a/v2/chapter-1.html",
+    "title": "Chapter 1: Executive Overview",
+    "section": "",
+    "text": "This report presents the results of the 2024 Annual Customer Satisfaction Survey, the second edition of this series. The survey was fielded in September–October 2024 with an expanded sample and enhanced analysis including a demographic breakdown.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-1.html#key-metrics-at-a-glance",
+    "href": "reports/dataset-a/v2/chapter-1.html#key-metrics-at-a-glance",
+    "title": "Chapter 1: Executive Overview",
+    "section": "Key Metrics at a Glance",
+    "text": "Key Metrics at a Glance\n\n\n\nMetric\n2024 (v2)\n2023 (v1)\nChange\n\n\n\n\nNet Promoter Score (NPS)\n62\n48\n+14\n\n\nOverall Satisfaction (mean, 1–5)\n4.2\n3.9\n+0.3\n\n\nResponse Rate\n68%\n62%\n+6 pp\n\n\nTotal Respondents\n820\n500\n+320\n\n\nSegments Covered\n3\n3\n—",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-1.html#programme-objectives",
+    "href": "reports/dataset-a/v2/chapter-1.html#programme-objectives",
+    "title": "Chapter 1: Executive Overview",
+    "section": "Programme Objectives",
+    "text": "Programme Objectives\nThis edition extends the 2023 baseline (Acme Corp Analytics Team 2023) with three additional goals:\n\nTrack year-over-year trends across all KPIs.\nExpand the sample for improved statistical precision.\nAnalyse satisfaction differences by customer demographics (age, industry, company size) for the first time.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-1.html#nps-interpretation",
+    "href": "reports/dataset-a/v2/chapter-1.html#nps-interpretation",
+    "title": "Chapter 1: Executive Overview",
+    "section": "NPS Interpretation",
+    "text": "NPS Interpretation\nThe 2024 NPS of 62 represents a significant improvement over 2023 (48) and places Acme Corp in the Excellent range for the SaaS sector (Reichheld 2003). Promoters now constitute 70% of respondents, while Detractors have fallen to 8%.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-1.html#how-to-navigate-this-report",
+    "href": "reports/dataset-a/v2/chapter-1.html#how-to-navigate-this-report",
+    "title": "Chapter 1: Executive Overview",
+    "section": "How to Navigate This Report",
+    "text": "How to Navigate This Report\n\nChapter 2 describes the updated methodology and expanded sampling design.\nChapter 3 presents findings including year-over-year comparisons and the new demographic breakdown.\nThe Appendix contains the full survey instrument and updated frequency tables.\nThe References page lists all cited works.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-3.html",
+    "href": "reports/dataset-b/v1/chapter-3.html",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "",
+    "text": "Total FY 2023 revenue of €3.1M was distributed across quarters as follows:\n\n\n\nQuarter\nRevenue\n% of Annual\nQoQ Growth\n\n\n\n\nQ1 2023\n€620K\n20%\n—\n\n\nQ2 2023\n€710K\n23%\n+14.5%\n\n\nQ3 2023\n€890K\n29%\n+25.4%\n\n\nQ4 2023\n€880K\n28%\n−1.1%\n\n\nTotal\n€3.1M\n100%\n—\n\n\n\nQ3 was the strongest quarter, driven by a cluster of enterprise renewals and three new enterprise logos in the North region.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-3.html#revenue-by-quarter",
+    "href": "reports/dataset-b/v1/chapter-3.html#revenue-by-quarter",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "",
+    "text": "Total FY 2023 revenue of €3.1M was distributed across quarters as follows:\n\n\n\nQuarter\nRevenue\n% of Annual\nQoQ Growth\n\n\n\n\nQ1 2023\n€620K\n20%\n—\n\n\nQ2 2023\n€710K\n23%\n+14.5%\n\n\nQ3 2023\n€890K\n29%\n+25.4%\n\n\nQ4 2023\n€880K\n28%\n−1.1%\n\n\nTotal\n€3.1M\n100%\n—\n\n\n\nQ3 was the strongest quarter, driven by a cluster of enterprise renewals and three new enterprise logos in the North region.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-3.html#pipeline-conversion-funnel",
+    "href": "reports/dataset-b/v1/chapter-3.html#pipeline-conversion-funnel",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "Pipeline Conversion Funnel",
+    "text": "Pipeline Conversion Funnel\n\n\n\nStage\nOpportunities\nValue\nConversion to Next\n\n\n\n\nQualified\n668\n€18.2M\n44%\n\n\nProposal\n295\n€9.8M\n47%\n\n\nNegotiation\n139\n€5.8M\n54%\n\n\nClosed Won\n75\n€3.1M\n—\n\n\n\nOverall win rate from Qualified: 11% (75 of 668). Win rate from Negotiation: 54% — indicating late-stage attrition is low.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-3.html#performance-by-segment",
+    "href": "reports/dataset-b/v1/chapter-3.html#performance-by-segment",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "Performance by Segment",
+    "text": "Performance by Segment\n\n\n\nSegment\nDeals Closed\nRevenue\nAvg. Deal Size\nWin Rate\n\n\n\n\nEnterprise (500+ emp.)\n18\n€1.89M\n€105K\n41%\n\n\nMid-Market (50–499)\n72\n€0.92M\n€12.8K\n35%\n\n\nSMB (&lt;50 emp.)\n124\n€0.29M\n€2.3K\n28%",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-3.html#sales-cycle-length",
+    "href": "reports/dataset-b/v1/chapter-3.html#sales-cycle-length",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "Sales Cycle Length",
+    "text": "Sales Cycle Length\nAverage sales cycle by segment:\n\n\n\nSegment\nAvg. Cycle (days)\n\n\n\n\nEnterprise\n87\n\n\nMid-Market\n42\n\n\nSMB\n21",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-3.html#top-deals-fy-2023",
+    "href": "reports/dataset-b/v1/chapter-3.html#top-deals-fy-2023",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "Top Deals FY 2023",
+    "text": "Top Deals FY 2023\n\n\n\n#\nAccount\nSegment\nRegion\nValue\n\n\n\n\n1\nAlpha GmbH\nEnterprise\nNorth\n€310K\n\n\n2\nBeta Holding\nEnterprise\nCentral\n€255K\n\n\n3\nGamma SAS\nEnterprise\nSouth\n€198K\n\n\n4\nDelta NV\nMid-Market\nNorth\n€87K\n\n\n5\nEpsilon Ltd\nMid-Market\nCentral\n€74K\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nThe Appendix contains the full data extract definitions and the SQL query used to generate these figures.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-2.html",
+    "href": "reports/dataset-b/v1/chapter-2.html",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "",
+    "text": "Sales performance data is sourced from two internal systems:\n\nCRM System (Salesforce)\n\nProvides deal-level data including opportunity stage, close date, deal value, account segment, and assigned region. Used for win rate and pipeline analysis.\n\nERP System (SAP)\n\nProvides invoiced revenue figures, which are used as the authoritative source for reported revenue (as opposed to CRM bookings). Used for the revenue reconciliation table in the Appendix.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-2.html#data-sources",
+    "href": "reports/dataset-b/v1/chapter-2.html#data-sources",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "",
+    "text": "Sales performance data is sourced from two internal systems:\n\nCRM System (Salesforce)\n\nProvides deal-level data including opportunity stage, close date, deal value, account segment, and assigned region. Used for win rate and pipeline analysis.\n\nERP System (SAP)\n\nProvides invoiced revenue figures, which are used as the authoritative source for reported revenue (as opposed to CRM bookings). Used for the revenue reconciliation table in the Appendix.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-2.html#analysis-period",
+    "href": "reports/dataset-b/v1/chapter-2.html#analysis-period",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Analysis Period",
+    "text": "Analysis Period\nAll figures in this report cover 1 January 2023 – 31 December 2023 (FY 2023). Prior-year comparisons use the equivalent FY 2022 period.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-2.html#revenue-recognition",
+    "href": "reports/dataset-b/v1/chapter-2.html#revenue-recognition",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Revenue Recognition",
+    "text": "Revenue Recognition\nRevenue is recognised on an invoiced basis in the month the invoice is issued. Multi-year deals are spread across the contract period on a straight-line basis. This report does not include deferred revenue or contract modifications post-close (Khodakarami and Chan 2014).",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-2.html#exclusions",
+    "href": "reports/dataset-b/v1/chapter-2.html#exclusions",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Exclusions",
+    "text": "Exclusions\nThe following deal types are excluded from all figures:\n\nPartner-attributed deals (tracked separately in the Channel Report).\nInternal pilot accounts.\nDeals with invoice value &lt; €1,000 (treated as trial conversions).",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-2.html#regional-assignment",
+    "href": "reports/dataset-b/v1/chapter-2.html#regional-assignment",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Regional Assignment",
+    "text": "Regional Assignment\nRegion is determined by the billing address of the account at close date. The three regions covered in v1 are defined as:\n\n\n\nRegion\nCountries / Areas\n\n\n\n\nNorth\nGermany, Netherlands, Nordics\n\n\nSouth\nFrance, Spain, Italy, Portugal\n\n\nCentral\nUK, Ireland, Belgium, Austria",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-2.html#limitations",
+    "href": "reports/dataset-b/v1/chapter-2.html#limitations",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Limitations",
+    "text": "Limitations\n\nCRM data quality varies by rep; high-value deals were manually verified, but smaller deals rely on self-reported CRM entries.\nThe ERP–CRM reconciliation gap for FY 2023 is €42K (see Appendix D).",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/references.html",
+    "href": "reports/dataset-b/v2/references.html",
+    "title": "References",
+    "section": "",
+    "text": "The following works were cited or consulted in preparing this report.\n\n\n\n\nReferences\n\nAcme Corp Sales Intelligence Team. 2023. Annual Sales Performance Report 2023. Internal Report. Acme Corp.\n\n\nCoe, Alex, and Kim Schwartz. 2021. Sales Analytics: A Practical Guide to Leveraging Data for Growth. Business Expert Press.\n\n\nKhodakarami, Farnoosh, and Yolande E. Chan. 2014. “Exploring the Role of Customer Relationship Management Systems in Customer Knowledge Creation.” Information & Management 51 (1): 27–42.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "References"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/appendix.html",
+    "href": "reports/dataset-b/v2/appendix.html",
+    "title": "Appendix",
+    "section": "",
+    "text": "Unchanged from v1 with the addition of territory to support the East/West split.\n\n\n\n\n\n\n\n\nField\nSource\nDescription\n\n\n\n\nopportunity_id\nSalesforce\nUnique deal identifier\n\n\nclose_date\nSalesforce\nDate the deal moved to Closed Won/Lost\n\n\namount\nSalesforce\nDeal value in EUR (converted at close-date FX rate)\n\n\nsegment\nSalesforce\nAccount tier: Enterprise, Mid-Market, or SMB\n\n\nregion\nSalesforce\nDerived from account billing country\n\n\nterritory\nSalesforce\nSub-region for East/West (added March 2024)\n\n\nstage\nSalesforce\nCurrent pipeline stage\n\n\nowner_id\nSalesforce\nSales rep Salesforce user ID\n\n\nquota_period\nAnaplan\nLinked quota period from Anaplan (new in v2)",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/appendix.html#a.-crm-field-definitions",
+    "href": "reports/dataset-b/v2/appendix.html#a.-crm-field-definitions",
+    "title": "Appendix",
+    "section": "",
+    "text": "Unchanged from v1 with the addition of territory to support the East/West split.\n\n\n\n\n\n\n\n\nField\nSource\nDescription\n\n\n\n\nopportunity_id\nSalesforce\nUnique deal identifier\n\n\nclose_date\nSalesforce\nDate the deal moved to Closed Won/Lost\n\n\namount\nSalesforce\nDeal value in EUR (converted at close-date FX rate)\n\n\nsegment\nSalesforce\nAccount tier: Enterprise, Mid-Market, or SMB\n\n\nregion\nSalesforce\nDerived from account billing country\n\n\nterritory\nSalesforce\nSub-region for East/West (added March 2024)\n\n\nstage\nSalesforce\nCurrent pipeline stage\n\n\nowner_id\nSalesforce\nSales rep Salesforce user ID\n\n\nquota_period\nAnaplan\nLinked quota period from Anaplan (new in v2)",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/appendix.html#b.-sql-extraction-query-fy-2024",
+    "href": "reports/dataset-b/v2/appendix.html#b.-sql-extraction-query-fy-2024",
+    "title": "Appendix",
+    "section": "B. SQL Extraction Query (FY 2024)",
+    "text": "B. SQL Extraction Query (FY 2024)\nSELECT\n    o.opportunity_id,\n    a.account_name,\n    o.close_date,\n    o.amount,\n    o.segment,\n    o.region,\n    o.territory,\n    o.stage,\n    o.owner_id\nFROM\n    salesforce.opportunity   o\nJOIN\n    salesforce.account       a ON o.account_id = a.account_id\nWHERE\n    o.stage = 'Closed Won'\n    AND o.close_date BETWEEN '2024-01-01' AND '2024-12-31'\n    AND o.amount &gt;= 1000\n    AND o.type != 'Partner Sourced'\nORDER BY\n    o.close_date ASC;",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/appendix.html#c.-revenue-reconciliation-fy-2024",
+    "href": "reports/dataset-b/v2/appendix.html#c.-revenue-reconciliation-fy-2024",
+    "title": "Appendix",
+    "section": "C. Revenue Reconciliation (FY 2024)",
+    "text": "C. Revenue Reconciliation (FY 2024)\n\n\n\n\nAmount\n\n\n\n\nCRM Bookings (Salesforce, Closed Won)\n€4,253,000\n\n\nLess: CRM deals not yet invoiced\n−€44,000\n\n\nPlus: ERP invoices from prior-year deals\n+€118,000\n\n\nLess: Revenue from excluded deal types\n−€127,000\n\n\nERP-recognised revenue (this report)\n€4,200,000\n\n\nUnexplained gap\n€0",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/appendix.html#d.-fx-rates-used",
+    "href": "reports/dataset-b/v2/appendix.html#d.-fx-rates-used",
+    "title": "Appendix",
+    "section": "D. FX Rates Used",
+    "text": "D. FX Rates Used\nAll deal amounts were converted to EUR at the exchange rate on the close date. Annual average rates used for reference:\n\n\n\nCurrency\nAnnual Avg. Rate (vs EUR)\n\n\n\n\nGBP\n0.857\n\n\nPLN\n4.31\n\n\nUSD\n1.082\n\n\nCZK\n25.10",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/appendix.html#e.-multi-year-deal-spreading",
+    "href": "reports/dataset-b/v2/appendix.html#e.-multi-year-deal-spreading",
+    "title": "Appendix",
+    "section": "E. Multi-Year Deal Spreading",
+    "text": "E. Multi-Year Deal Spreading\nTwo multi-year contracts are included in FY 2024 figures on a straight-line basis:\n\n\n\nAccount\nTotal Contract Value\nContract Years\nFY 2024 Portion\n\n\n\n\nAlpha GmbH expansion\n€1,260K\n3\n€420K\n\n\nTheta SRL\n€530K\n2\n€265K",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-1.html",
+    "href": "reports/dataset-b/v2/chapter-1.html",
+    "title": "Chapter 1: Performance Summary",
+    "section": "",
+    "text": "This report presents the annual sales performance results for fiscal year 2024. Coverage has expanded from three to five regions following the launch of the East and West markets in March 2024.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-1.html#key-metrics-at-a-glance",
+    "href": "reports/dataset-b/v2/chapter-1.html#key-metrics-at-a-glance",
+    "title": "Chapter 1: Performance Summary",
+    "section": "Key Metrics at a Glance",
+    "text": "Key Metrics at a Glance\n\n\n\nMetric\nFY 2024 (v2)\nFY 2023 (v1)\nChange\n\n\n\n\nTotal Revenue\n€4.2M\n€3.1M\n+35%\n\n\nYoY Revenue Growth\n+35%\n+8%\n—\n\n\nTotal Deals Closed\n289\n214\n+75\n\n\nAverage Deal Size\n€14,900\n€14,500\n+€400\n\n\nWin Rate\n36%\n32%\n+4 pp\n\n\nRegions Covered\n5\n3\n+2",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-1.html#regional-overview",
+    "href": "reports/dataset-b/v2/chapter-1.html#regional-overview",
+    "title": "Chapter 1: Performance Summary",
+    "section": "Regional Overview",
+    "text": "Regional Overview\n\n\n\nRegion\nRevenue\nShare\nYoY Growth\n\n\n\n\nNorth\n€1.72M\n41%\n+23%\n\n\nSouth\n€0.98M\n23%\n+9%\n\n\nCentral\n€0.88M\n21%\n+10%\n\n\nEast (new)\n€0.36M\n9%\n—\n\n\nWest (new)\n€0.26M\n6%\n—\n\n\n\nThe North region again led growth among established markets. The two new markets (East and West) contributed a combined €0.62M in their first year of operation.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-1.html#highlights",
+    "href": "reports/dataset-b/v2/chapter-1.html#highlights",
+    "title": "Chapter 1: Performance Summary",
+    "section": "Highlights",
+    "text": "Highlights\n\nRevenue growth of +35% significantly exceeded the internal target of +20%.\nWin rate improved to 36% (internal target: 38%), approaching target.\nEnterprise segment maintained its dominant revenue contribution at 59% despite a growing SMB book of business.\nThe East market onboarding exceeded plan by 28% in its first three quarters.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-1.html#how-to-navigate-this-report",
+    "href": "reports/dataset-b/v2/chapter-1.html#how-to-navigate-this-report",
+    "title": "Chapter 1: Performance Summary",
+    "section": "How to Navigate This Report",
+    "text": "How to Navigate This Report\n\nChapter 2 describes the updated data sources and methodology for the expanded five-region coverage.\nChapter 3 presents detailed findings with year-over-year comparisons and a new-market analysis.\nThe Appendix provides field definitions and the updated SQL extraction logic.\nThe References page lists all cited works.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "docs/example-doc.html",
+    "href": "docs/example-doc.html",
+    "title": "Site Usage Guide",
+    "section": "",
+    "text": "This page demonstrates how non-report documents work in this portal. It uses the main site sidebar (no version switcher, no version-scoped search) and can be extended freely with any Quarto content type.",
+    "crumbs": [
+      "Home",
+      "Documentation",
+      "Site Usage Guide"
+    ]
+  },
+  {
+    "objectID": "docs/example-doc.html#how-the-reports-portal-is-structured",
+    "href": "docs/example-doc.html#how-the-reports-portal-is-structured",
+    "title": "Site Usage Guide",
+    "section": "How the Reports Portal is Structured",
+    "text": "How the Reports Portal is Structured\nThe site has three layers of directory metadata:\nreports/                     # reports/_metadata.yml — shared defaults\n└── dataset-a/               # dataset-a/_metadata.yml — author, source, etc.\n    ├── v1/                  # v1/_metadata.yml — sidebar, date, version switcher\n    │   ├── chapter-1.qmd\n    │   └── ...\n    └── v2/                  # v2/_metadata.yml — sidebar, date, version switcher\n        └── ...\ndocs/                        # docs/_metadata.yml — sidebar: main\n    └── example-doc.qmd\nQuarto inherits metadata from parent _metadata.yml files automatically, so each chapter page picks up its sidebar assignment, bibliography, and version switcher metadata without any duplication in its own frontmatter.",
+    "crumbs": [
+      "Home",
+      "Documentation",
+      "Site Usage Guide"
+    ]
+  },
+  {
+    "objectID": "docs/example-doc.html#how-to-add-a-new-report",
+    "href": "docs/example-doc.html#how-to-add-a-new-report",
+    "title": "Site Usage Guide",
+    "section": "How to Add a New Report",
+    "text": "How to Add a New Report\n\nCreate directories:\nreports/dataset-c/v1/\nreports/dataset-c/v2/\nCopy and adapt _metadata.yml files from an existing dataset:\n\nreports/dataset-c/_metadata.yml — update dataset-id, dataset-name, author.\nreports/dataset-c/v1/_metadata.yml — update sidebar, date, version, and the report-version-data meta content.\nreports/dataset-c/v2/_metadata.yml — same, with current: \"v2\".\n\nCreate the bibliography file: reports/dataset-c/dataset-c.bib\nCreate the five chapter files in each version directory: chapter-1.qmd, chapter-2.qmd, chapter-3.qmd, appendix.qmd, references.qmd\nIn references.qmd, override:\nsuppress-bibliography: false\nnocite: \"@*\"\nUpdate _quarto.yml — add two new sidebar definitions (dataset-c-v1 and dataset-c-v2) following the existing pattern, and add Dataset C to the navbar menu and main sidebar contents.\nUpdate index.qmd — add a card linking to reports/dataset-c/v2/chapter-1.qmd.\n\nNo changes to site.js or styles.css are needed — they work generically.",
+    "crumbs": [
+      "Home",
+      "Documentation",
+      "Site Usage Guide"
+    ]
+  },
+  {
+    "objectID": "docs/example-doc.html#how-to-add-a-non-report-document",
+    "href": "docs/example-doc.html#how-to-add-a-non-report-document",
+    "title": "Site Usage Guide",
+    "section": "How to Add a Non-Report Document",
+    "text": "How to Add a Non-Report Document\n\nCreate a .qmd file in docs/ (or a new directory of your choice).\nThe docs/_metadata.yml sets sidebar: main, so all files here use the main navigation sidebar automatically.\nIf you create a new top-level directory (not reports/ or docs/), add a _metadata.yml there with sidebar: main to assign the correct sidebar.",
+    "crumbs": [
+      "Home",
+      "Documentation",
+      "Site Usage Guide"
+    ]
+  },
+  {
+    "objectID": "docs/example-doc.html#version-switcher-mechanics",
+    "href": "docs/example-doc.html#version-switcher-mechanics",
+    "title": "Site Usage Guide",
+    "section": "Version Switcher Mechanics",
+    "text": "Version Switcher Mechanics\nEach version’s _metadata.yml injects a &lt;meta&gt; tag into the page &lt;head&gt;:\n&lt;meta name=\"report-version-data\"\n      content='{\"dataset\":\"dataset-a\",\"datasetName\":\"Customer Satisfaction\",\n                \"versions\":[\"v1\",\"v2\"],\"current\":\"v2\",\"latest\":\"v2\"}'&gt;\nsite.js reads this tag on page load and renders a dropdown bar at the top of the article. Switching versions navigates to the same page slug in the target version (e.g., chapter-2.html → chapter-2.html).",
+    "crumbs": [
+      "Home",
+      "Documentation",
+      "Site Usage Guide"
+    ]
+  },
+  {
+    "objectID": "docs/example-doc.html#search-scoping",
+    "href": "docs/example-doc.html#search-scoping",
+    "title": "Site Usage Guide",
+    "section": "Search Scoping",
+    "text": "Search Scoping\nWhen you are viewing a report page, site.js automatically restricts search results to the current dataset’s pages using a MutationObserver that filters results as they appear. A badge reads “Searching within: DATASET-A”. Click “× Search all” to disable filtering for that search session.\nThe scoping is at the dataset level, not the version level — results from both v1 and v2 of the same dataset are shown together. To restrict to the current version only, change the path prefix in site.js to include the version segment (one-line change, clearly commented).",
+    "crumbs": [
+      "Home",
+      "Documentation",
+      "Site Usage Guide"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-2.html",
+    "href": "reports/dataset-b/v2/chapter-2.html",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "",
+    "text": "The v2 report uses the same primary sources as v1 (Acme Corp Sales Intelligence Team 2023), with additions to accommodate the expanded regional coverage.\n\nCRM System (Salesforce)\n\nUnchanged from v1. Regional mapping updated in March 2024 to include East and West territories.\n\nERP System (SAP)\n\nUnchanged from v1. The FX conversion table was updated to reflect 2024 exchange rates.\n\nNew: Territory Planning Tool (Anaplan)\n\nAdded for v2 to provide quota attainment and pipeline coverage metrics by territory. Previously maintained in spreadsheets.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-2.html#data-sources",
+    "href": "reports/dataset-b/v2/chapter-2.html#data-sources",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "",
+    "text": "The v2 report uses the same primary sources as v1 (Acme Corp Sales Intelligence Team 2023), with additions to accommodate the expanded regional coverage.\n\nCRM System (Salesforce)\n\nUnchanged from v1. Regional mapping updated in March 2024 to include East and West territories.\n\nERP System (SAP)\n\nUnchanged from v1. The FX conversion table was updated to reflect 2024 exchange rates.\n\nNew: Territory Planning Tool (Anaplan)\n\nAdded for v2 to provide quota attainment and pipeline coverage metrics by territory. Previously maintained in spreadsheets.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-2.html#analysis-period",
+    "href": "reports/dataset-b/v2/chapter-2.html#analysis-period",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Analysis Period",
+    "text": "Analysis Period\nAll figures cover 1 January 2024 – 31 December 2024 (FY 2024). Year-over-year comparisons use the FY 2023 period. East and West market data is available from 1 March 2024 (launch date); annualised projections are noted where used.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-2.html#revenue-recognition",
+    "href": "reports/dataset-b/v2/chapter-2.html#revenue-recognition",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Revenue Recognition",
+    "text": "Revenue Recognition\nRevenue recognition methodology is unchanged from v1 (Khodakarami and Chan 2014). Multi-year deal spreading now accounts for two multi-year contracts signed in FY 2024 (Alpha GmbH expansion: 3-year term; Theta SRL: 2-year term).",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-2.html#regional-definitions-updated-for-v2",
+    "href": "reports/dataset-b/v2/chapter-2.html#regional-definitions-updated-for-v2",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Regional Definitions — Updated for v2",
+    "text": "Regional Definitions — Updated for v2\n\n\n\nRegion\nCountries / Areas\n\n\n\n\nNorth\nGermany, Netherlands, Nordics (unchanged)\n\n\nSouth\nFrance, Spain, Italy, Portugal (unchanged)\n\n\nCentral\nUK, Ireland, Belgium, Austria (unchanged)\n\n\nEast (new)\nPoland, Czech Republic, Hungary, Romania\n\n\nWest (new)\nCanada, United States (SMB-only pilot)\n\n\n\nThe West region is a limited SMB-only pilot. Enterprise deals originating in North America are handled through the Channel team and are not included in this report.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-2.html#quota-attainment-new-in-v2",
+    "href": "reports/dataset-b/v2/chapter-2.html#quota-attainment-new-in-v2",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Quota Attainment (New in v2)",
+    "text": "Quota Attainment (New in v2)\nFrom Anaplan, FY 2024 quota attainment by region:\n\n\n\nRegion\nQuota\nAttainment\n%\n\n\n\n\nNorth\n€1.5M\n€1.72M\n115%\n\n\nSouth\n€1.0M\n€0.98M\n98%\n\n\nCentral\n€0.9M\n€0.88M\n98%\n\n\nEast\n€0.3M\n€0.36M\n120%\n\n\nWest\n€0.3M\n€0.26M\n87%",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-2.html#limitations",
+    "href": "reports/dataset-b/v2/chapter-2.html#limitations",
+    "title": "Chapter 2: Data Sources & Methodology",
+    "section": "Limitations",
+    "text": "Limitations\n\nEast and West markets have less than one full year of CRM history; pipeline metrics for these regions should be interpreted with caution.\nThe Anaplan integration was completed in May 2024; Q1 quota attainment was back-filled and may be less accurate than Q2–Q4 figures.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 2: Data Sources & Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-3.html",
+    "href": "reports/dataset-b/v2/chapter-3.html",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "",
+    "text": "Total FY 2024 revenue of €4.2M across quarters:\n\n\n\nQuarter\nRevenue\n% of Annual\nQoQ Growth\nvs Q 2023\n\n\n\n\nQ1 2024\n€820K\n20%\n—\n+32%\n\n\nQ2 2024\n€990K\n24%\n+21%\n+39%\n\n\nQ3 2024\n€1,210K\n29%\n+22%\n+36%\n\n\nQ4 2024\n€1,180K\n28%\n−2%\n+34%\n\n\nTotal\n€4,200K\n100%\n—\n+35%\n\n\n\nEvery quarter exceeded its FY 2023 equivalent by more than 30%.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-3.html#revenue-by-quarter",
+    "href": "reports/dataset-b/v2/chapter-3.html#revenue-by-quarter",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "",
+    "text": "Total FY 2024 revenue of €4.2M across quarters:\n\n\n\nQuarter\nRevenue\n% of Annual\nQoQ Growth\nvs Q 2023\n\n\n\n\nQ1 2024\n€820K\n20%\n—\n+32%\n\n\nQ2 2024\n€990K\n24%\n+21%\n+39%\n\n\nQ3 2024\n€1,210K\n29%\n+22%\n+36%\n\n\nQ4 2024\n€1,180K\n28%\n−2%\n+34%\n\n\nTotal\n€4,200K\n100%\n—\n+35%\n\n\n\nEvery quarter exceeded its FY 2023 equivalent by more than 30%.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-3.html#pipeline-conversion-funnel",
+    "href": "reports/dataset-b/v2/chapter-3.html#pipeline-conversion-funnel",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "Pipeline Conversion Funnel",
+    "text": "Pipeline Conversion Funnel\n\n\n\nStage\nOpportunities\nValue\nConversion to Next\n\n\n\n\nQualified\n803\n€23.4M\n48%\n\n\nProposal\n386\n€14.1M\n51%\n\n\nNegotiation\n197\n€8.6M\n58%\n\n\nClosed Won\n114\n€4.2M\n—\n\n\n\nWin rate from Negotiation improved to 58% (+4 pp vs v1). Overall win rate from Qualified: 14% (vs 11% in FY 2023).",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-3.html#performance-by-segment",
+    "href": "reports/dataset-b/v2/chapter-3.html#performance-by-segment",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "Performance by Segment",
+    "text": "Performance by Segment\n\n\n\nSegment\nDeals\nRevenue\nAvg. Deal Size\nWin Rate\n\n\n\n\nEnterprise\n21\n€2.48M\n€118K\n44%\n\n\nMid-Market\n98\n€1.43M\n€14.6K\n38%\n\n\nSMB\n170\n€0.29M\n€1.7K\n31%\n\n\n\nEnterprise win rate improved 3 pp year-over-year; SMB win rate increased 3 pp, driven by a streamlined self-serve checkout introduced in Q2 2024.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-3.html#new-markets-analysis-east-west",
+    "href": "reports/dataset-b/v2/chapter-3.html#new-markets-analysis-east-west",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "New Markets Analysis (East & West)",
+    "text": "New Markets Analysis (East & West)\n\n\n\n\nEast\nWest\n\n\n\n\nLaunch date\n2024-03-01\n2024-03-01\n\n\nDeals closed\n34\n21\n\n\nRevenue\n€360K\n€260K\n\n\nWin rate\n39%\n31%\n\n\nAvg. deal size\n€10.6K\n€12.4K\n\n\n\nThe East market exceeded its first-year revenue plan by 28%. Win rate (39%) is already above the company average (36%), reflecting a less competitive regional market and a strong partner ecosystem.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v2/chapter-3.html#top-5-deals-fy-2024",
+    "href": "reports/dataset-b/v2/chapter-3.html#top-5-deals-fy-2024",
+    "title": "Chapter 3: Detailed Findings",
+    "section": "Top 5 Deals FY 2024",
+    "text": "Top 5 Deals FY 2024\n\n\n\n#\nAccount\nSegment\nRegion\nValue\n\n\n\n\n1\nAlpha GmbH (expansion)\nEnterprise\nNorth\n€420K\n\n\n2\nZeta Corp\nEnterprise\nNorth\n€340K\n\n\n3\nEta Holding\nEnterprise\nCentral\n€290K\n\n\n4\nTheta SRL\nEnterprise\nSouth\n€265K\n\n\n5\nIota Sp.z.o.o.\nEnterprise\nEast\n€198K\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nSee the Appendix for updated field definitions and the FY 2024 SQL extraction query.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v2 (2024, latest)",
+      "Chapter 3: Detailed Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-1.html",
+    "href": "reports/dataset-b/v1/chapter-1.html",
+    "title": "Chapter 1: Performance Summary",
+    "section": "",
+    "text": "This report presents the annual sales performance results for fiscal year 2023. Data was extracted from the Acme Corp CRM and ERP systems and covers three sales regions: North, South, and Central.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-1.html#key-metrics-at-a-glance",
+    "href": "reports/dataset-b/v1/chapter-1.html#key-metrics-at-a-glance",
+    "title": "Chapter 1: Performance Summary",
+    "section": "Key Metrics at a Glance",
+    "text": "Key Metrics at a Glance\n\n\n\nMetric\nFY 2023\n\n\n\n\nTotal Revenue\n€3.1M\n\n\nYoY Revenue Growth\n+8%\n\n\nTotal Deals Closed\n214\n\n\nAverage Deal Size\n€14,500\n\n\nWin Rate\n32%\n\n\nRegions Covered\n3 (North, South, Central)",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-1.html#regional-overview",
+    "href": "reports/dataset-b/v1/chapter-1.html#regional-overview",
+    "title": "Chapter 1: Performance Summary",
+    "section": "Regional Overview",
+    "text": "Regional Overview\n\n\n\nRegion\nRevenue\nShare\nYoY Growth\n\n\n\n\nNorth\n€1.4M\n45%\n+14%\n\n\nSouth\n€0.9M\n29%\n+4%\n\n\nCentral\n€0.8M\n26%\n+5%\n\n\n\nThe North region was the strongest performer in FY 2023, benefiting from three large enterprise deals closed in Q3.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-1.html#highlights",
+    "href": "reports/dataset-b/v1/chapter-1.html#highlights",
+    "title": "Chapter 1: Performance Summary",
+    "section": "Highlights",
+    "text": "Highlights\n\nEnterprise segment drove 61% of total revenue despite representing only 18% of deal volume — consistent with prior internal benchmarks (Acme Corp Sales Intelligence Team 2023).\nWin rate of 32% is in line with industry averages for the SaaS mid-market space, though below the internal target of 38%.\nAverage deal size of €14,500 represents an increase of €1,200 over the FY 2022 result.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/chapter-1.html#how-to-navigate-this-report",
+    "href": "reports/dataset-b/v1/chapter-1.html#how-to-navigate-this-report",
+    "title": "Chapter 1: Performance Summary",
+    "section": "How to Navigate This Report",
+    "text": "How to Navigate This Report\n\nChapter 2 describes data sources and analytical methodology.\nChapter 3 presents detailed regional and segment findings.\nThe Appendix provides field definitions, the SQL extraction query, and a revenue reconciliation table.\nThe References page lists all cited works.\n\n\n\n\n\n\n\nNote\n\n\n\nThis is version 1 of the Sales Performance Report (October 2023). A newer version covering FY 2024 is available — see the version selector above.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Chapter 1: Performance Summary"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/appendix.html",
+    "href": "reports/dataset-b/v1/appendix.html",
+    "title": "Appendix",
+    "section": "",
+    "text": "Field\nSource\nDescription\n\n\n\n\nopportunity_id\nSalesforce\nUnique deal identifier\n\n\nclose_date\nSalesforce\nDate the deal moved to Closed Won/Lost\n\n\namount\nSalesforce\nDeal value in EUR (converted at close-date FX rate)\n\n\nsegment\nSalesforce\nAccount tier: Enterprise, Mid-Market, or SMB\n\n\nregion\nSalesforce\nDerived from account billing country\n\n\nstage\nSalesforce\nCurrent pipeline stage\n\n\nowner_id\nSalesforce\nSales rep Salesforce user ID",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/appendix.html#a.-crm-field-definitions",
+    "href": "reports/dataset-b/v1/appendix.html#a.-crm-field-definitions",
+    "title": "Appendix",
+    "section": "",
+    "text": "Field\nSource\nDescription\n\n\n\n\nopportunity_id\nSalesforce\nUnique deal identifier\n\n\nclose_date\nSalesforce\nDate the deal moved to Closed Won/Lost\n\n\namount\nSalesforce\nDeal value in EUR (converted at close-date FX rate)\n\n\nsegment\nSalesforce\nAccount tier: Enterprise, Mid-Market, or SMB\n\n\nregion\nSalesforce\nDerived from account billing country\n\n\nstage\nSalesforce\nCurrent pipeline stage\n\n\nowner_id\nSalesforce\nSales rep Salesforce user ID",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/appendix.html#b.-erp-field-definitions",
+    "href": "reports/dataset-b/v1/appendix.html#b.-erp-field-definitions",
+    "title": "Appendix",
+    "section": "B. ERP Field Definitions",
+    "text": "B. ERP Field Definitions\n\n\n\n\n\n\n\n\nField\nSource\nDescription\n\n\n\n\ninvoice_id\nSAP\nUnique invoice identifier\n\n\ninvoice_date\nSAP\nDate invoice was issued\n\n\ninvoiced_amount\nSAP\nAmount invoiced in EUR\n\n\naccount_id\nSAP\nLinks to CRM account via master data\n\n\nrevenue_type\nSAP\nNew Business, Renewal, Expansion, or Churn credit",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/appendix.html#c.-sql-extraction-query",
+    "href": "reports/dataset-b/v1/appendix.html#c.-sql-extraction-query",
+    "title": "Appendix",
+    "section": "C. SQL Extraction Query",
+    "text": "C. SQL Extraction Query\nThe following query was used to extract deal-level data from Salesforce:\nSELECT\n    opportunity_id,\n    account_name,\n    close_date,\n    amount,\n    segment,\n    region,\n    stage,\n    owner_id\nFROM\n    salesforce.opportunity\nWHERE\n    stage = 'Closed Won'\n    AND close_date BETWEEN '2023-01-01' AND '2023-12-31'\n    AND amount &gt;= 1000           -- exclude trial conversions\n    AND type != 'Partner Sourced' -- exclude partner deals\nORDER BY\n    close_date ASC;",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/appendix.html#d.-revenue-reconciliation",
+    "href": "reports/dataset-b/v1/appendix.html#d.-revenue-reconciliation",
+    "title": "Appendix",
+    "section": "D. Revenue Reconciliation",
+    "text": "D. Revenue Reconciliation\n\n\n\n\nAmount\n\n\n\n\nCRM Bookings (Salesforce, Closed Won)\n€3,142,000\n\n\nLess: CRM deals not yet invoiced\n−€31,000\n\n\nPlus: ERP invoices from prior-year deals\n+€71,000\n\n\nLess: Revenue from excluded deal types\n−€82,000\n\n\nERP-recognised revenue (this report)\n€3,100,000\n\n\nUnexplained gap\n€0",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-b/v1/references.html",
+    "href": "reports/dataset-b/v1/references.html",
+    "title": "References",
+    "section": "",
+    "text": "The following works were cited or consulted in preparing this report.\n\n\n\n\nReferences\n\nAcme Corp Sales Intelligence Team. 2023. Annual Sales Performance Report 2023. Internal Report. Acme Corp.\n\n\nCoe, Alex, and Kim Schwartz. 2021. Sales Analytics: A Practical Guide to Leveraging Data for Growth. Business Expert Press.\n\n\nKhodakarami, Farnoosh, and Yolande E. Chan. 2014. “Exploring the Role of Customer Relationship Management Systems in Customer Knowledge Creation.” Information & Management 51 (1): 27–42.",
+    "crumbs": [
+      "Home",
+      "Sales Performance — v1 (2023)",
+      "References"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-2.html",
+    "href": "reports/dataset-a/v2/chapter-2.html",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "",
+    "text": "The 2024 Customer Satisfaction Survey retained the core instrument from 2023 (Acme Corp Analytics Team 2023) with two additions: a 5-item demographic block and a systematic open-text coding protocol. The questionnaire comprised 27 items total.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-2.html#survey-design",
+    "href": "reports/dataset-a/v2/chapter-2.html#survey-design",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "",
+    "text": "The 2024 Customer Satisfaction Survey retained the core instrument from 2023 (Acme Corp Analytics Team 2023) with two additions: a 5-item demographic block and a systematic open-text coding protocol. The questionnaire comprised 27 items total.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-2.html#sampling-frame-and-expanded-sample",
+    "href": "reports/dataset-a/v2/chapter-2.html#sampling-frame-and-expanded-sample",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "Sampling Frame and Expanded Sample",
+    "text": "Sampling Frame and Expanded Sample\nThe sampling frame was drawn from the CRM system as of 1 September 2024. Following learnings from v1, the invitation volume was scaled up to achieve 800+ usable responses across segments (Rea and Parker 2014).\nTarget sample: 1,500 invitations sent Usable responses: 820 (response rate: 68% after quality checks)\n\n\n\nSegment\nInvitations\nResponses\nRate\n\n\n\n\nPremium\n450\n318\n71%\n\n\nStandard\n750\n385\n51%\n\n\nBasic\n300\n117\n39%",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-2.html#questionnaire-changes-from-v1",
+    "href": "reports/dataset-a/v2/chapter-2.html#questionnaire-changes-from-v1",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "Questionnaire Changes from v1",
+    "text": "Questionnaire Changes from v1\n\n\n\nSection\nv1\nv2\n\n\n\n\nOverall satisfaction\n1 item\n1 item (unchanged)\n\n\nNPS\n1 item\n1 item (unchanged)\n\n\nDriver items\n15 items\n15 items (unchanged)\n\n\nOpen text\n2 optional\n2 optional (unchanged)\n\n\nDemographics\n—\n5 new items\n\n\n\nThe demographic items capture: industry sector, company size (employees), respondent role, years as an Acme Corp customer, and age group.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-2.html#analytical-approach",
+    "href": "reports/dataset-a/v2/chapter-2.html#analytical-approach",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "Analytical Approach",
+    "text": "Analytical Approach\nAs in v1, responses were weighted post hoc by segment. New for v2: demographic subgroup analysis was conducted where subgroup n ≥ 30. Open-text responses were coded into themes using a structured codebook developed by two independent analysts (inter-rater reliability κ = 0.81).",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-2.html#comparison-with-v1",
+    "href": "reports/dataset-a/v2/chapter-2.html#comparison-with-v1",
+    "title": "Chapter 2: Survey Methodology",
+    "section": "Comparison with v1",
+    "text": "Comparison with v1\nYear-over-year comparisons are made on a like-for-like basis using the 15 driver items and the two primary KPIs (overall satisfaction and NPS). Demographic analyses are new for v2 and have no prior-year comparator.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 2: Survey Methodology"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-3.html",
+    "href": "reports/dataset-a/v2/chapter-3.html",
+    "title": "Chapter 3: Key Findings",
+    "section": "",
+    "text": "The mean overall satisfaction score improved from 3.9 in 2023 to 4.2 in 2024 (+0.3 on the 5-point scale). All three segments showed improvement.\n\n\n\nSegment\n2024 Mean\n2023 Mean\nChange\n\n\n\n\nPremium\n4.5\n4.3\n+0.2\n\n\nStandard\n4.1\n3.8\n+0.3\n\n\nBasic\n3.8\n3.6\n+0.2\n\n\nTotal\n4.2\n3.9\n+0.3",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-3.html#overall-satisfaction",
+    "href": "reports/dataset-a/v2/chapter-3.html#overall-satisfaction",
+    "title": "Chapter 3: Key Findings",
+    "section": "",
+    "text": "The mean overall satisfaction score improved from 3.9 in 2023 to 4.2 in 2024 (+0.3 on the 5-point scale). All three segments showed improvement.\n\n\n\nSegment\n2024 Mean\n2023 Mean\nChange\n\n\n\n\nPremium\n4.5\n4.3\n+0.2\n\n\nStandard\n4.1\n3.8\n+0.3\n\n\nBasic\n3.8\n3.6\n+0.2\n\n\nTotal\n4.2\n3.9\n+0.3",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-3.html#net-promoter-score",
+    "href": "reports/dataset-a/v2/chapter-3.html#net-promoter-score",
+    "title": "Chapter 3: Key Findings",
+    "section": "Net Promoter Score",
+    "text": "Net Promoter Score\nThe 2024 NPS of 62 represents a 14-point improvement over the 2023 baseline.\n\n\n\nCategory\n2024\n2023\nChange\n\n\n\n\nPromoters (9–10)\n70%\n60%\n+10 pp\n\n\nPassives (7–8)\n22%\n28%\n−6 pp\n\n\nDetractors (0–6)\n8%\n12%\n−4 pp\n\n\nNPS\n62\n48\n+14",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-3.html#satisfaction-drivers",
+    "href": "reports/dataset-a/v2/chapter-3.html#satisfaction-drivers",
+    "title": "Chapter 3: Key Findings",
+    "section": "Satisfaction Drivers",
+    "text": "Satisfaction Drivers\nThe top drivers of overall satisfaction are largely unchanged from v1, though product reliability has strengthened further:\n\nProduct reliability (β = 0.46) — stronger than in 2023.\nCustomer support responsiveness (β = 0.33).\nEase of use (β = 0.27).\nValue for money (β = 0.22) — new entrant in top 5.\nPricing fairness (β = 0.18).",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-3.html#areas-for-improvement",
+    "href": "reports/dataset-a/v2/chapter-3.html#areas-for-improvement",
+    "title": "Chapter 3: Key Findings",
+    "section": "Areas for Improvement",
+    "text": "Areas for Improvement\nDelivery time and billing clarity remain the lowest-rated dimensions but have improved since 2023:\n\n\n\nItem\n2024 Mean\n2023 Mean\nChange\n\n\n\n\nDelivery/provisioning time\n3.4\n3.1\n+0.3\n\n\nBilling clarity\n3.6\n3.3\n+0.3\n\n\nDocumentation quality\n3.7\n3.4\n+0.3",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-3.html#new-demographic-breakdown",
+    "href": "reports/dataset-a/v2/chapter-3.html#new-demographic-breakdown",
+    "title": "Chapter 3: Key Findings",
+    "section": "New: Demographic Breakdown",
+    "text": "New: Demographic Breakdown\nThis analysis is new in v2 and has no prior-year comparator.\nYounger customers (age 18–34) report lower satisfaction (mean: 3.8) than customers aged 35–54 (mean: 4.3) and 55+ (mean: 4.4). Post-hoc analysis suggests this is primarily driven by lower ratings for documentation quality and onboarding experience in the younger cohort.\nSatisfaction is also lower in organisations with fewer than 50 employees (mean: 3.9) versus mid-market (50–499 employees, mean: 4.2) and enterprise (500+ employees, mean: 4.4).",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v2/chapter-3.html#open-text-theme-analysis",
+    "href": "reports/dataset-a/v2/chapter-3.html#open-text-theme-analysis",
+    "title": "Chapter 3: Key Findings",
+    "section": "Open-Text Theme Analysis",
+    "text": "Open-Text Theme Analysis\nThe most frequent themes in positive open-text responses: - “Reliable platform, rarely any downtime” (n=187 mentions) - “Support team very responsive” (n=143 mentions)\nThe most frequent themes in improvement requests: - “Faster provisioning of new features” (n=94 mentions) - “Clearer pricing tiers” (n=81 mentions)\n\n\n\n\n\n\nTip\n\n\n\nFull frequency tables and the open-text codebook are in the Appendix.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v2 (2024, latest)",
+      "Chapter 3: Key Findings"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-1.html",
+    "href": "reports/dataset-a/v1/chapter-1.html",
+    "title": "Chapter 1: Executive Overview",
+    "section": "",
+    "text": "This report presents the results of the 2023 Annual Customer Satisfaction Survey conducted across all Acme Corp customer segments. The survey was fielded in October–November 2023 and forms the first version of this annual reporting series.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-1.html#key-metrics-at-a-glance",
+    "href": "reports/dataset-a/v1/chapter-1.html#key-metrics-at-a-glance",
+    "title": "Chapter 1: Executive Overview",
+    "section": "Key Metrics at a Glance",
+    "text": "Key Metrics at a Glance\n\n\n\nMetric\n2023 Value\n\n\n\n\nNet Promoter Score (NPS)\n48\n\n\nOverall Satisfaction (mean, 1–5 scale)\n3.9\n\n\nResponse Rate\n62%\n\n\nTotal Respondents\n500\n\n\nCustomer Segments Covered\n3 (Premium, Standard, Basic)",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-1.html#programme-objectives",
+    "href": "reports/dataset-a/v1/chapter-1.html#programme-objectives",
+    "title": "Chapter 1: Executive Overview",
+    "section": "Programme Objectives",
+    "text": "Programme Objectives\nThe Customer Satisfaction Survey Programme has three primary objectives:\n\nMeasure overall satisfaction and NPS across customer tiers.\nIdentify the key drivers of satisfaction and dissatisfaction.\nTrack year-over-year trends to inform product and service decisions.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-1.html#nps-interpretation",
+    "href": "reports/dataset-a/v1/chapter-1.html#nps-interpretation",
+    "title": "Chapter 1: Executive Overview",
+    "section": "NPS Interpretation",
+    "text": "NPS Interpretation\nAn NPS of 48 places Acme Corp in the Good category for the software-as-a-service sector, where benchmarks typically range from 30 to 65 (Reichheld 2003). Promoters (score 9–10) represent 60% of respondents, with Detractors (0–6) at 12%.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/chapter-1.html#how-to-navigate-this-report",
+    "href": "reports/dataset-a/v1/chapter-1.html#how-to-navigate-this-report",
+    "title": "Chapter 1: Executive Overview",
+    "section": "How to Navigate This Report",
+    "text": "How to Navigate This Report\n\nChapter 2 describes the survey methodology and sampling approach.\nChapter 3 presents the full findings including segment and driver analysis.\nThe Appendix contains the survey instrument and full frequency tables.\nThe References page lists all cited works.\n\n\n\n\n\n\n\nNote\n\n\n\nThis is version 1 of the Customer Satisfaction Report (December 2023). A newer version is available — see the version selector above.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Chapter 1: Executive Overview"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/appendix.html",
+    "href": "reports/dataset-a/v1/appendix.html",
+    "title": "Appendix",
+    "section": "",
+    "text": "The following items were included in the 2023 Customer Satisfaction Survey.\nSection 1 — Overall Satisfaction\n\nHow satisfied are you overall with Acme Corp’s products and services? (1 = Very dissatisfied, 5 = Very satisfied)\n\nSection 2 — Net Promoter Score\n\nHow likely are you to recommend Acme Corp to a colleague or peer? (0 = Not at all likely, 10 = Extremely likely)\n\nSection 3 — Driver Items (1 = Very dissatisfied, 5 = Very satisfied)\n\n\n\n#\nItem\n\n\n\n\n1\nProduct reliability and uptime\n\n\n2\nCustomer support responsiveness\n\n\n3\nEase of use of the platform\n\n\n4\nFairness of pricing\n\n\n5\nOnboarding and initial setup experience\n\n\n6\nQuality of documentation\n\n\n7\nSpeed of delivery / provisioning\n\n\n8\nBilling clarity and accuracy\n\n\n9\nFeature completeness for your use case\n\n\n10\nValue for money\n\n\n11\nCommunication from your account manager\n\n\n12\nIssue resolution speed\n\n\n13\nPlatform performance\n\n\n14\nIntegration capability with other tools\n\n\n15\nOverall trust in Acme Corp as a partner",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/appendix.html#a.-survey-instrument",
+    "href": "reports/dataset-a/v1/appendix.html#a.-survey-instrument",
+    "title": "Appendix",
+    "section": "",
+    "text": "The following items were included in the 2023 Customer Satisfaction Survey.\nSection 1 — Overall Satisfaction\n\nHow satisfied are you overall with Acme Corp’s products and services? (1 = Very dissatisfied, 5 = Very satisfied)\n\nSection 2 — Net Promoter Score\n\nHow likely are you to recommend Acme Corp to a colleague or peer? (0 = Not at all likely, 10 = Extremely likely)\n\nSection 3 — Driver Items (1 = Very dissatisfied, 5 = Very satisfied)\n\n\n\n#\nItem\n\n\n\n\n1\nProduct reliability and uptime\n\n\n2\nCustomer support responsiveness\n\n\n3\nEase of use of the platform\n\n\n4\nFairness of pricing\n\n\n5\nOnboarding and initial setup experience\n\n\n6\nQuality of documentation\n\n\n7\nSpeed of delivery / provisioning\n\n\n8\nBilling clarity and accuracy\n\n\n9\nFeature completeness for your use case\n\n\n10\nValue for money\n\n\n11\nCommunication from your account manager\n\n\n12\nIssue resolution speed\n\n\n13\nPlatform performance\n\n\n14\nIntegration capability with other tools\n\n\n15\nOverall trust in Acme Corp as a partner",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/appendix.html#b.-full-frequency-tables",
+    "href": "reports/dataset-a/v1/appendix.html#b.-full-frequency-tables",
+    "title": "Appendix",
+    "section": "B. Full Frequency Tables",
+    "text": "B. Full Frequency Tables\n\nOverall Satisfaction by Segment\n\n\n\n\n\n\n\n\n\n\nScore\nPremium (n=201)\nStandard (n=215)\nBasic (n=84)\nTotal (n=500)\n\n\n\n\n5\n38%\n22%\n18%\n27%\n\n\n4\n45%\n38%\n31%\n39%\n\n\n3\n12%\n28%\n33%\n24%\n\n\n2\n4%\n9%\n14%\n8%\n\n\n1\n1%\n3%\n4%\n2%\n\n\nMean\n4.3\n3.8\n3.6\n3.9",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/appendix.html#c.-weighting-model-parameters",
+    "href": "reports/dataset-a/v1/appendix.html#c.-weighting-model-parameters",
+    "title": "Appendix",
+    "section": "C. Weighting Model Parameters",
+    "text": "C. Weighting Model Parameters\nPost-stratification weights were computed to match the known population distribution of customers by segment and region. The effective sample size after weighting was 438 (design effect: 1.14).",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/appendix.html#d.-data-quality-checks",
+    "href": "reports/dataset-a/v1/appendix.html#d.-data-quality-checks",
+    "title": "Appendix",
+    "section": "D. Data Quality Checks",
+    "text": "D. Data Quality Checks\nResponses were excluded if:\n\nCompletion time was under 90 seconds (speeders: n=12).\nMore than 30% of driver items were missing (n=5).\nDuplicate submissions detected by IP address (n=3).",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "reports/dataset-a/v1/references.html",
+    "href": "reports/dataset-a/v1/references.html",
+    "title": "References",
+    "section": "",
+    "text": "The following works were cited or consulted in preparing this report.\n\n\n\n\nReferences\n\nAcme Corp Analytics Team. 2023. Customer Satisfaction Annual Report 2023. Internal Report. Acme Corp.\n\n\nRea, Louis M., and Richard A. Parker. 2014. Designing and Conducting Survey Research: A Comprehensive Guide. 4th ed. Jossey-Bass.\n\n\nReichheld, Frederick F. 2003. “The One Number You Need to Grow.” Harvard Business Review 81 (12): 46–54.",
+    "crumbs": [
+      "Home",
+      "Customer Satisfaction — v1 (2023)",
+      "References"
+    ]
+  }
+]

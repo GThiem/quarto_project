@@ -1,0 +1,69 @@
+---
+title: "Chapter 3: Detailed Findings"
+---
+
+## Revenue by Quarter
+
+Total FY 2024 revenue of €4.2M across quarters:
+
+| Quarter | Revenue | % of Annual | QoQ Growth | vs Q 2023 |
+|---------|---------|-------------|-----------|-----------|
+| Q1 2024 | €820K | 20% | — | +32% |
+| Q2 2024 | €990K | 24% | +21% | +39% |
+| Q3 2024 | €1,210K | 29% | +22% | +36% |
+| Q4 2024 | €1,180K | 28% | −2% | +34% |
+| **Total** | **€4,200K** | 100% | — | **+35%** |
+
+Every quarter exceeded its FY 2023 equivalent by more than 30%.
+
+## Pipeline Conversion Funnel
+
+| Stage | Opportunities | Value | Conversion to Next |
+|-------|--------------|-------|-------------------|
+| Qualified | 803 | €23.4M | 48% |
+| Proposal | 386 | €14.1M | 51% |
+| Negotiation | 197 | €8.6M | 58% |
+| Closed Won | 114 | €4.2M | — |
+
+Win rate from Negotiation improved to **58%** (+4 pp vs v1).
+Overall win rate from Qualified: **14%** (vs 11% in FY 2023).
+
+## Performance by Segment
+
+| Segment | Deals | Revenue | Avg. Deal Size | Win Rate |
+|---------|-------|---------|----------------|---------|
+| Enterprise | 21 | €2.48M | €118K | 44% |
+| Mid-Market | 98 | €1.43M | €14.6K | 38% |
+| SMB | 170 | €0.29M | €1.7K | 31% |
+
+Enterprise win rate improved 3 pp year-over-year; SMB win rate increased
+3 pp, driven by a streamlined self-serve checkout introduced in Q2 2024.
+
+## New Markets Analysis (East & West)
+
+| | East | West |
+|--|------|------|
+| Launch date | 2024-03-01 | 2024-03-01 |
+| Deals closed | 34 | 21 |
+| Revenue | €360K | €260K |
+| Win rate | 39% | 31% |
+| Avg. deal size | €10.6K | €12.4K |
+
+The East market exceeded its first-year revenue plan by 28%. Win rate (39%)
+is already above the company average (36%), reflecting a less competitive
+regional market and a strong partner ecosystem.
+
+## Top 5 Deals FY 2024
+
+| # | Account | Segment | Region | Value |
+|---|---------|---------|--------|-------|
+| 1 | Alpha GmbH (expansion) | Enterprise | North | €420K |
+| 2 | Zeta Corp | Enterprise | North | €340K |
+| 3 | Eta Holding | Enterprise | Central | €290K |
+| 4 | Theta SRL | Enterprise | South | €265K |
+| 5 | Iota Sp.z.o.o. | Enterprise | East | €198K |
+
+::: {.callout-tip}
+See the [Appendix](appendix.qmd) for updated field definitions and the FY 2024
+SQL extraction query.
+:::

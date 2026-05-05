@@ -1,0 +1,61 @@
+---
+title: "Appendix"
+---
+
+## A. CRM Field Definitions
+
+| Field | Source | Description |
+|-------|--------|-------------|
+| `opportunity_id` | Salesforce | Unique deal identifier |
+| `close_date` | Salesforce | Date the deal moved to Closed Won/Lost |
+| `amount` | Salesforce | Deal value in EUR (converted at close-date FX rate) |
+| `segment` | Salesforce | Account tier: Enterprise, Mid-Market, or SMB |
+| `region` | Salesforce | Derived from account billing country |
+| `stage` | Salesforce | Current pipeline stage |
+| `owner_id` | Salesforce | Sales rep Salesforce user ID |
+
+## B. ERP Field Definitions
+
+| Field | Source | Description |
+|-------|--------|-------------|
+| `invoice_id` | SAP | Unique invoice identifier |
+| `invoice_date` | SAP | Date invoice was issued |
+| `invoiced_amount` | SAP | Amount invoiced in EUR |
+| `account_id` | SAP | Links to CRM account via master data |
+| `revenue_type` | SAP | New Business, Renewal, Expansion, or Churn credit |
+
+## C. SQL Extraction Query
+
+The following query was used to extract deal-level data from Salesforce:
+
+```sql
+SELECT
+    opportunity_id,
+    account_name,
+    close_date,
+    amount,
+    segment,
+    region,
+    stage,
+    owner_id
+FROM
+    salesforce.opportunity
+WHERE
+    stage = 'Closed Won'
+    AND close_date BETWEEN '2023-01-01' AND '2023-12-31'
+    AND amount >= 1000           -- exclude trial conversions
+    AND type != 'Partner Sourced' -- exclude partner deals
+ORDER BY
+    close_date ASC;
+```
+
+## D. Revenue Reconciliation
+
+| | Amount |
+|--|--------|
+| CRM Bookings (Salesforce, Closed Won) | €3,142,000 |
+| Less: CRM deals not yet invoiced | −€31,000 |
+| Plus: ERP invoices from prior-year deals | +€71,000 |
+| Less: Revenue from excluded deal types | −€82,000 |
+| **ERP-recognised revenue (this report)** | **€3,100,000** |
+| Unexplained gap | **€0** |

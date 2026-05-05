@@ -1,0 +1,8 @@
+# Inherited by all versions of Dataset A.
+# Sidebar and version switcher are set at the version level (_metadata.yml in v1/ and v2/).
+author: "Analytics Team"
+affiliation: "Acme Corp"
+dataset-id: "dataset-a"
+dataset-name: "Customer Satisfaction"
+dataset-source: "Annual Customer Survey Programme"
+dataset-latest-version: "v2"

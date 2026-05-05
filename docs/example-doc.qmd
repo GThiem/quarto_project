@@ -1,0 +1,95 @@
+---
+title: "Site Usage Guide"
+---
+
+This page demonstrates how non-report documents work in this portal.
+It uses the main site sidebar (no version switcher, no version-scoped search)
+and can be extended freely with any Quarto content type.
+
+## How the Reports Portal is Structured
+
+The site has three layers of directory metadata:
+
+```
+reports/                     # reports/_metadata.yml — shared defaults
+└── dataset-a/               # dataset-a/_metadata.yml — author, source, etc.
+    ├── v1/                  # v1/_metadata.yml — sidebar, date, version switcher
+    │   ├── chapter-1.qmd
+    │   └── ...
+    └── v2/                  # v2/_metadata.yml — sidebar, date, version switcher
+        └── ...
+docs/                        # docs/_metadata.yml — sidebar: main
+    └── example-doc.qmd
+```
+
+Quarto inherits metadata from parent `_metadata.yml` files automatically,
+so each chapter page picks up its sidebar assignment, bibliography, and
+version switcher metadata without any duplication in its own frontmatter.
+
+## How to Add a New Report
+
+1. **Create directories:**
+   ```
+   reports/dataset-c/v1/
+   reports/dataset-c/v2/
+   ```
+
+2. **Copy and adapt `_metadata.yml` files** from an existing dataset:
+   - `reports/dataset-c/_metadata.yml` — update `dataset-id`, `dataset-name`, author.
+   - `reports/dataset-c/v1/_metadata.yml` — update `sidebar`, `date`, `version`,
+     and the `report-version-data` meta content.
+   - `reports/dataset-c/v2/_metadata.yml` — same, with `current: "v2"`.
+
+3. **Create the bibliography file:**
+   `reports/dataset-c/dataset-c.bib`
+
+4. **Create the five chapter files** in each version directory:
+   `chapter-1.qmd`, `chapter-2.qmd`, `chapter-3.qmd`, `appendix.qmd`, `references.qmd`
+
+   In `references.qmd`, override:
+   ```yaml
+   suppress-bibliography: false
+   nocite: "@*"
+   ```
+
+5. **Update `_quarto.yml`** — add two new sidebar definitions
+   (`dataset-c-v1` and `dataset-c-v2`) following the existing pattern,
+   and add Dataset C to the navbar menu and main sidebar contents.
+
+6. **Update `index.qmd`** — add a card linking to `reports/dataset-c/v2/chapter-1.qmd`.
+
+No changes to `site.js` or `styles.css` are needed — they work generically.
+
+## How to Add a Non-Report Document
+
+1. Create a `.qmd` file in `docs/` (or a new directory of your choice).
+2. The `docs/_metadata.yml` sets `sidebar: main`, so all files here use the
+   main navigation sidebar automatically.
+3. If you create a new top-level directory (not `reports/` or `docs/`),
+   add a `_metadata.yml` there with `sidebar: main` to assign the correct sidebar.
+
+## Version Switcher Mechanics
+
+Each version's `_metadata.yml` injects a `<meta>` tag into the page `<head>`:
+
+```html
+<meta name="report-version-data"
+      content='{"dataset":"dataset-a","datasetName":"Customer Satisfaction",
+                "versions":["v1","v2"],"current":"v2","latest":"v2"}'>
+```
+
+`site.js` reads this tag on page load and renders a dropdown bar at the top
+of the article. Switching versions navigates to the same page slug in the
+target version (e.g., `chapter-2.html` → `chapter-2.html`).
+
+## Search Scoping
+
+When you are viewing a report page, `site.js` automatically restricts
+search results to the current dataset's pages using a `MutationObserver`
+that filters results as they appear. A badge reads "Searching within: DATASET-A".
+Click "× Search all" to disable filtering for that search session.
+
+The scoping is at the **dataset level**, not the version level — results from
+both v1 and v2 of the same dataset are shown together. To restrict to the
+current version only, change the path prefix in `site.js` to include the
+version segment (one-line change, clearly commented).

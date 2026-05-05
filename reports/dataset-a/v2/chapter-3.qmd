@@ -1,0 +1,75 @@
+---
+title: "Chapter 3: Key Findings"
+---
+
+## Overall Satisfaction
+
+The mean overall satisfaction score improved from 3.9 in 2023 to **4.2 in 2024**
+(+0.3 on the 5-point scale). All three segments showed improvement.
+
+| Segment | 2024 Mean | 2023 Mean | Change |
+|---------|-----------|-----------|--------|
+| Premium | 4.5 | 4.3 | +0.2 |
+| Standard | 4.1 | 3.8 | +0.3 |
+| Basic | 3.8 | 3.6 | +0.2 |
+| **Total** | **4.2** | **3.9** | **+0.3** |
+
+## Net Promoter Score
+
+The 2024 NPS of **62** represents a 14-point improvement over the 2023 baseline.
+
+| Category | 2024 | 2023 | Change |
+|----------|------|------|--------|
+| Promoters (9–10) | 70% | 60% | +10 pp |
+| Passives (7–8) | 22% | 28% | −6 pp |
+| Detractors (0–6) | 8% | 12% | −4 pp |
+| **NPS** | **62** | **48** | **+14** |
+
+## Satisfaction Drivers
+
+The top drivers of overall satisfaction are largely unchanged from v1, though
+product reliability has strengthened further:
+
+1. **Product reliability** (β = 0.46) — stronger than in 2023.
+2. **Customer support responsiveness** (β = 0.33).
+3. **Ease of use** (β = 0.27).
+4. **Value for money** (β = 0.22) — new entrant in top 5.
+5. **Pricing fairness** (β = 0.18).
+
+## Areas for Improvement
+
+Delivery time and billing clarity remain the lowest-rated dimensions but have
+improved since 2023:
+
+| Item | 2024 Mean | 2023 Mean | Change |
+|------|-----------|-----------|--------|
+| Delivery/provisioning time | 3.4 | 3.1 | +0.3 |
+| Billing clarity | 3.6 | 3.3 | +0.3 |
+| Documentation quality | 3.7 | 3.4 | +0.3 |
+
+## New: Demographic Breakdown
+
+*This analysis is new in v2 and has no prior-year comparator.*
+
+Younger customers (age 18–34) report lower satisfaction (mean: 3.8) than
+customers aged 35–54 (mean: 4.3) and 55+ (mean: 4.4). Post-hoc analysis
+suggests this is primarily driven by lower ratings for documentation quality
+and onboarding experience in the younger cohort.
+
+Satisfaction is also lower in organisations with fewer than 50 employees
+(mean: 3.9) versus mid-market (50–499 employees, mean: 4.2) and enterprise
+(500+ employees, mean: 4.4).
+
+## Open-Text Theme Analysis
+
+The most frequent themes in positive open-text responses:
+- *"Reliable platform, rarely any downtime"* (n=187 mentions)
+- *"Support team very responsive"* (n=143 mentions)
+
+The most frequent themes in improvement requests:
+- *"Faster provisioning of new features"* (n=94 mentions)
+- *"Clearer pricing tiers"* (n=81 mentions)
+
+::: {.callout-tip}
+Full frequency tables and the open-text codebook are in the [Appendix](appendix.qmd).
+:::

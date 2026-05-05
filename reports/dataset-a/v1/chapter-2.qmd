@@ -1,0 +1,48 @@
+---
+title: "Chapter 2: Survey Methodology"
+---
+
+## Survey Design
+
+The 2023 Customer Satisfaction Survey was designed as a self-administered online
+questionnaire comprising 22 items. The survey was distributed via email invitation
+to all active customers with at least three months of account tenure.
+
+## Sampling Frame
+
+The sampling frame was drawn from the CRM system as of 1 October 2023.
+Customers were stratified by segment (Premium, Standard, Basic) and region,
+then randomly sampled within each stratum to achieve proportional representation.
+
+**Target sample:** 1,000 invitations sent
+**Usable responses:** 500 (response rate: 62% after quality checks)
+
+| Segment | Invitations | Responses | Rate |
+|---------|-------------|-----------|------|
+| Premium | 300 | 201 | 67% |
+| Standard | 500 | 215 | 43% |
+| Basic | 200 | 84 | 42% |
+
+## Questionnaire Structure
+
+The instrument comprised four sections [@rea-parker-2014]:
+
+1. **Overall satisfaction** — single 5-point Likert item.
+2. **NPS item** — standard 0–10 recommend-to-a-friend question.
+3. **Driver items** — 15 items covering product quality, support, pricing,
+   onboarding, and delivery.
+4. **Open text** — two optional free-text questions.
+
+## Analytical Approach
+
+Responses were weighted post hoc to correct for differential non-response by
+segment. NPS was calculated as `% Promoters − % Detractors`. Driver importance
+was estimated using a stepwise regression of overall satisfaction on driver items.
+
+## Limitations
+
+- Self-selection bias: customers with strong opinions (positive or negative) may
+  be over-represented.
+- Single time-point measurement; longitudinal trends cannot yet be established
+  for this first edition.
+- Open-text responses were not systematically coded for v1; this is planned for v2.

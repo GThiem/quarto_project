@@ -1,0 +1,7 @@
+---
+title: "References"
+suppress-bibliography: false
+nocite: "@*"
+---
+
+The following works were cited or consulted in preparing this report.

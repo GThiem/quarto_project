@@ -1,0 +1,56 @@
+---
+title: "Chapter 3: Key Findings"
+---
+
+## Overall Satisfaction
+
+The mean overall satisfaction score in 2023 was **3.9 out of 5**.
+Premium-tier customers reported notably higher satisfaction (4.3) than
+Standard (3.8) and Basic (3.6) tier customers.
+
+## Net Promoter Score
+
+The 2023 NPS of **48** breaks down as follows:
+
+| Category | Score Range | % of Respondents |
+|----------|-------------|-----------------|
+| Promoters | 9–10 | 60% |
+| Passives | 7–8 | 28% |
+| Detractors | 0–6 | 12% |
+
+NPS = 60% − 12% = **48**
+
+## Satisfaction Drivers
+
+Regression analysis identified the following as the strongest drivers of
+overall satisfaction:
+
+1. **Product reliability** (β = 0.42) — the single most important driver.
+2. **Customer support responsiveness** (β = 0.31).
+3. **Ease of use** (β = 0.28).
+4. **Pricing fairness** (β = 0.19).
+5. **Onboarding experience** (β = 0.14).
+
+## Areas for Improvement
+
+The lowest-rated items were:
+
+- **Delivery/provisioning time** (mean: 3.1/5) — cited in 34% of open-text responses.
+- **Billing clarity** (mean: 3.3/5).
+- **Documentation quality** (mean: 3.4/5).
+
+## Segment Highlights
+
+**Premium:** High satisfaction across all dimensions; primary concern is pricing
+relative to perceived value.
+
+**Standard:** Most price-sensitive segment; satisfaction drops sharply when
+support wait times exceed expectations.
+
+**Basic:** Highest proportion of at-risk customers; onboarding experience is
+the dominant pain point.
+
+::: {.callout-tip}
+See the [Appendix](appendix.qmd) for full frequency tables broken down by
+segment and region.
+:::

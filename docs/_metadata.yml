@@ -1,0 +1,2 @@
+# All files in docs/ use the main sidebar (not a report-version sidebar).
+sidebar: main

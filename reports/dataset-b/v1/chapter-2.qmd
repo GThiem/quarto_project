@@ -1,0 +1,53 @@
+---
+title: "Chapter 2: Data Sources & Methodology"
+---
+
+## Data Sources
+
+Sales performance data is sourced from two internal systems:
+
+**CRM System (Salesforce)**
+: Provides deal-level data including opportunity stage, close date, deal value,
+  account segment, and assigned region. Used for win rate and pipeline analysis.
+
+**ERP System (SAP)**
+: Provides invoiced revenue figures, which are used as the authoritative source
+  for reported revenue (as opposed to CRM bookings). Used for the revenue
+  reconciliation table in the Appendix.
+
+## Analysis Period
+
+All figures in this report cover **1 January 2023 – 31 December 2023** (FY 2023).
+Prior-year comparisons use the equivalent FY 2022 period.
+
+## Revenue Recognition
+
+Revenue is recognised on an invoiced basis in the month the invoice is issued.
+Multi-year deals are spread across the contract period on a straight-line basis.
+This report does not include deferred revenue or contract modifications
+post-close [@khodakarami-2014].
+
+## Exclusions
+
+The following deal types are excluded from all figures:
+
+- Partner-attributed deals (tracked separately in the Channel Report).
+- Internal pilot accounts.
+- Deals with invoice value < €1,000 (treated as trial conversions).
+
+## Regional Assignment
+
+Region is determined by the billing address of the account at close date.
+The three regions covered in v1 are defined as:
+
+| Region | Countries / Areas |
+|--------|------------------|
+| North | Germany, Netherlands, Nordics |
+| South | France, Spain, Italy, Portugal |
+| Central | UK, Ireland, Belgium, Austria |
+
+## Limitations
+
+- CRM data quality varies by rep; high-value deals were manually verified,
+  but smaller deals rely on self-reported CRM entries.
+- The ERP–CRM reconciliation gap for FY 2023 is €42K (see Appendix D).

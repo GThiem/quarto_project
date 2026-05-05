@@ -1,0 +1,40 @@
+---
+title: "Chapter 1: Executive Overview"
+---
+
+This report presents the results of the 2024 Annual Customer Satisfaction Survey,
+the second edition of this series. The survey was fielded in September–October 2024
+with an expanded sample and enhanced analysis including a demographic breakdown.
+
+## Key Metrics at a Glance
+
+| Metric | 2024 (v2) | 2023 (v1) | Change |
+|--------|-----------|-----------|--------|
+| Net Promoter Score (NPS) | **62** | 48 | +14 |
+| Overall Satisfaction (mean, 1–5) | **4.2** | 3.9 | +0.3 |
+| Response Rate | 68% | 62% | +6 pp |
+| Total Respondents | **820** | 500 | +320 |
+| Segments Covered | 3 | 3 | — |
+
+## Programme Objectives
+
+This edition extends the 2023 baseline [@csat-acme-2023] with three additional goals:
+
+1. **Track** year-over-year trends across all KPIs.
+2. **Expand** the sample for improved statistical precision.
+3. **Analyse** satisfaction differences by customer demographics (age, industry,
+   company size) for the first time.
+
+## NPS Interpretation
+
+The 2024 NPS of 62 represents a significant improvement over 2023 (48) and places
+Acme Corp in the *Excellent* range for the SaaS sector [@reichheld-2003].
+Promoters now constitute 70% of respondents, while Detractors have fallen to 8%.
+
+## How to Navigate This Report
+
+- **Chapter 2** describes the updated methodology and expanded sampling design.
+- **Chapter 3** presents findings including year-over-year comparisons and the
+  new demographic breakdown.
+- The **Appendix** contains the full survey instrument and updated frequency tables.
+- The **References** page lists all cited works.

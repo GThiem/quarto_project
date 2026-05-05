@@ -1,0 +1,66 @@
+---
+title: "Chapter 2: Data Sources & Methodology"
+---
+
+## Data Sources
+
+The v2 report uses the same primary sources as v1 [@sales-acme-2023],
+with additions to accommodate the expanded regional coverage.
+
+**CRM System (Salesforce)**
+: Unchanged from v1. Regional mapping updated in March 2024 to include
+  East and West territories.
+
+**ERP System (SAP)**
+: Unchanged from v1. The FX conversion table was updated to reflect
+  2024 exchange rates.
+
+**New: Territory Planning Tool (Anaplan)**
+: Added for v2 to provide quota attainment and pipeline coverage metrics
+  by territory. Previously maintained in spreadsheets.
+
+## Analysis Period
+
+All figures cover **1 January 2024 – 31 December 2024** (FY 2024).
+Year-over-year comparisons use the FY 2023 period. East and West market
+data is available from **1 March 2024** (launch date); annualised projections
+are noted where used.
+
+## Revenue Recognition
+
+Revenue recognition methodology is unchanged from v1 [@khodakarami-2014].
+Multi-year deal spreading now accounts for two multi-year contracts signed
+in FY 2024 (Alpha GmbH expansion: 3-year term; Theta SRL: 2-year term).
+
+## Regional Definitions — Updated for v2
+
+| Region | Countries / Areas |
+|--------|------------------|
+| North | Germany, Netherlands, Nordics *(unchanged)* |
+| South | France, Spain, Italy, Portugal *(unchanged)* |
+| Central | UK, Ireland, Belgium, Austria *(unchanged)* |
+| East *(new)* | Poland, Czech Republic, Hungary, Romania |
+| West *(new)* | Canada, United States (SMB-only pilot) |
+
+The West region is a limited SMB-only pilot. Enterprise deals originating
+in North America are handled through the Channel team and are not included
+in this report.
+
+## Quota Attainment (New in v2)
+
+From Anaplan, FY 2024 quota attainment by region:
+
+| Region | Quota | Attainment | % |
+|--------|-------|-----------|---|
+| North | €1.5M | €1.72M | 115% |
+| South | €1.0M | €0.98M | 98% |
+| Central | €0.9M | €0.88M | 98% |
+| East | €0.3M | €0.36M | 120% |
+| West | €0.3M | €0.26M | 87% |
+
+## Limitations
+
+- East and West markets have less than one full year of CRM history;
+  pipeline metrics for these regions should be interpreted with caution.
+- The Anaplan integration was completed in May 2024; Q1 quota attainment
+  was back-filled and may be less accurate than Q2–Q4 figures.

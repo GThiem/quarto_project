@@ -1,0 +1,63 @@
+---
+title: "Chapter 3: Detailed Findings"
+---
+
+## Revenue by Quarter
+
+Total FY 2023 revenue of €3.1M was distributed across quarters as follows:
+
+| Quarter | Revenue | % of Annual | QoQ Growth |
+|---------|---------|-------------|-----------|
+| Q1 2023 | €620K | 20% | — |
+| Q2 2023 | €710K | 23% | +14.5% |
+| Q3 2023 | €890K | 29% | +25.4% |
+| Q4 2023 | €880K | 28% | −1.1% |
+| **Total** | **€3.1M** | 100% | — |
+
+Q3 was the strongest quarter, driven by a cluster of enterprise renewals and
+three new enterprise logos in the North region.
+
+## Pipeline Conversion Funnel
+
+| Stage | Opportunities | Value | Conversion to Next |
+|-------|--------------|-------|-------------------|
+| Qualified | 668 | €18.2M | 44% |
+| Proposal | 295 | €9.8M | 47% |
+| Negotiation | 139 | €5.8M | 54% |
+| Closed Won | 75 | €3.1M | — |
+
+Overall win rate from Qualified: **11%** (75 of 668).
+Win rate from Negotiation: **54%** — indicating late-stage attrition is low.
+
+## Performance by Segment
+
+| Segment | Deals Closed | Revenue | Avg. Deal Size | Win Rate |
+|---------|-------------|---------|----------------|---------|
+| Enterprise (500+ emp.) | 18 | €1.89M | €105K | 41% |
+| Mid-Market (50–499) | 72 | €0.92M | €12.8K | 35% |
+| SMB (<50 emp.) | 124 | €0.29M | €2.3K | 28% |
+
+## Sales Cycle Length
+
+Average sales cycle by segment:
+
+| Segment | Avg. Cycle (days) |
+|---------|------------------|
+| Enterprise | 87 |
+| Mid-Market | 42 |
+| SMB | 21 |
+
+## Top Deals FY 2023
+
+| # | Account | Segment | Region | Value |
+|---|---------|---------|--------|-------|
+| 1 | Alpha GmbH | Enterprise | North | €310K |
+| 2 | Beta Holding | Enterprise | Central | €255K |
+| 3 | Gamma SAS | Enterprise | South | €198K |
+| 4 | Delta NV | Mid-Market | North | €87K |
+| 5 | Epsilon Ltd | Mid-Market | Central | €74K |
+
+::: {.callout-tip}
+The [Appendix](appendix.qmd) contains the full data extract definitions and the
+SQL query used to generate these figures.
+:::

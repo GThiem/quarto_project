@@ -1,0 +1,50 @@
+---
+title: "Chapter 2: Survey Methodology"
+---
+
+## Survey Design
+
+The 2024 Customer Satisfaction Survey retained the core instrument from 2023
+[@csat-acme-2023] with two additions: a 5-item demographic block and a systematic
+open-text coding protocol. The questionnaire comprised 27 items total.
+
+## Sampling Frame and Expanded Sample
+
+The sampling frame was drawn from the CRM system as of 1 September 2024.
+Following learnings from v1, the invitation volume was scaled up to achieve
+800+ usable responses across segments [@rea-parker-2014].
+
+**Target sample:** 1,500 invitations sent
+**Usable responses:** 820 (response rate: 68% after quality checks)
+
+| Segment | Invitations | Responses | Rate |
+|---------|-------------|-----------|------|
+| Premium | 450 | 318 | 71% |
+| Standard | 750 | 385 | 51% |
+| Basic | 300 | 117 | 39% |
+
+## Questionnaire Changes from v1
+
+| Section | v1 | v2 |
+|---------|----|----|
+| Overall satisfaction | 1 item | 1 item (unchanged) |
+| NPS | 1 item | 1 item (unchanged) |
+| Driver items | 15 items | 15 items (unchanged) |
+| Open text | 2 optional | 2 optional (unchanged) |
+| **Demographics** | **—** | **5 new items** |
+
+The demographic items capture: industry sector, company size (employees),
+respondent role, years as an Acme Corp customer, and age group.
+
+## Analytical Approach
+
+As in v1, responses were weighted post hoc by segment. New for v2:
+demographic subgroup analysis was conducted where subgroup n ≥ 30.
+Open-text responses were coded into themes using a structured codebook
+developed by two independent analysts (inter-rater reliability κ = 0.81).
+
+## Comparison with v1
+
+Year-over-year comparisons are made on a like-for-like basis using the
+15 driver items and the two primary KPIs (overall satisfaction and NPS).
+Demographic analyses are new for v2 and have no prior-year comparator.

@@ -1,0 +1,77 @@
+---
+title: "Appendix"
+---
+
+## A. Survey Instrument
+
+The 2024 instrument retained all 22 items from 2023 and added a 5-item
+demographic block. Changes from v1 are noted where applicable.
+
+**Section 1 — Overall Satisfaction**
+
+> *How satisfied are you overall with Acme Corp's products and services?*
+> (1 = Very dissatisfied, 5 = Very satisfied)
+
+**Section 2 — Net Promoter Score**
+
+> *How likely are you to recommend Acme Corp to a colleague or peer?*
+> (0 = Not at all likely, 10 = Extremely likely)
+
+**Section 3 — Driver Items** *(same 15 items as v1, 1–5 scale)*
+
+**Section 4 — Demographics** *(new in v2)*
+
+| # | Item | Response Options |
+|---|------|-----------------|
+| D1 | Industry sector | 12 categories + Other |
+| D2 | Company size | <10, 10–49, 50–499, 500–4999, 5000+ |
+| D3 | Your role | Executive, Manager, Individual Contributor, Other |
+| D4 | Years as Acme Corp customer | <1, 1–2, 3–5, 5+ |
+| D5 | Age group | 18–34, 35–54, 55+ |
+
+## B. Full Frequency Tables
+
+### Overall Satisfaction by Segment
+
+| Score | Premium (n=318) | Standard (n=385) | Basic (n=117) | Total (n=820) |
+|-------|----------------|-----------------|---------------|---------------|
+| 5 | 46% | 30% | 24% | 34% |
+| 4 | 41% | 42% | 37% | 41% |
+| 3 | 9% | 21% | 27% | 19% |
+| 2 | 3% | 5% | 9% | 5% |
+| 1 | 1% | 2% | 3% | 2% |
+| **Mean** | **4.5** | **4.1** | **3.8** | **4.2** |
+
+### Overall Satisfaction by Age Group
+
+| Score | 18–34 (n=142) | 35–54 (n=387) | 55+ (n=291) |
+|-------|--------------|--------------|------------|
+| 5 | 21% | 36% | 43% |
+| 4 | 38% | 43% | 40% |
+| 3 | 28% | 16% | 13% |
+| 2 | 10% | 4% | 3% |
+| 1 | 3% | 1% | 1% |
+| **Mean** | **3.8** | **4.3** | **4.4** |
+
+## C. Open-Text Codebook
+
+| Theme Code | Description | Count |
+|-----------|-------------|-------|
+| REL | Platform reliability praised | 187 |
+| SUP | Support responsiveness praised | 143 |
+| PROV | Provisioning speed requested | 94 |
+| PRICE | Pricing clarity requested | 81 |
+| DOC | Documentation improvements requested | 76 |
+| FEAT | Feature gap mentioned | 63 |
+
+## D. Weighting Model Parameters
+
+Post-stratification weights ranged from 0.78 to 1.31.
+Effective sample size: 741; design effect: 1.11.
+
+## E. Statistical Tests
+
+Year-over-year comparisons of means used independent-samples t-tests.
+All reported improvements (NPS, overall satisfaction) are significant at p < 0.01.
+Demographic subgroup analyses used one-way ANOVA with Bonferroni correction
+for multiple comparisons.

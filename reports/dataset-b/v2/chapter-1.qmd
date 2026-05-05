@@ -1,0 +1,49 @@
+---
+title: "Chapter 1: Performance Summary"
+---
+
+This report presents the annual sales performance results for fiscal year 2024.
+Coverage has expanded from three to five regions following the launch of the
+East and West markets in March 2024.
+
+## Key Metrics at a Glance
+
+| Metric | FY 2024 (v2) | FY 2023 (v1) | Change |
+|--------|-------------|-------------|--------|
+| Total Revenue | **€4.2M** | €3.1M | +35% |
+| YoY Revenue Growth | **+35%** | +8% | — |
+| Total Deals Closed | 289 | 214 | +75 |
+| Average Deal Size | €14,900 | €14,500 | +€400 |
+| Win Rate | 36% | 32% | +4 pp |
+| Regions Covered | **5** | 3 | +2 |
+
+## Regional Overview
+
+| Region | Revenue | Share | YoY Growth |
+|--------|---------|-------|------------|
+| North | €1.72M | 41% | +23% |
+| South | €0.98M | 23% | +9% |
+| Central | €0.88M | 21% | +10% |
+| East *(new)* | €0.36M | 9% | — |
+| West *(new)* | €0.26M | 6% | — |
+
+The North region again led growth among established markets.
+The two new markets (East and West) contributed a combined €0.62M
+in their first year of operation.
+
+## Highlights
+
+- **Revenue growth of +35%** significantly exceeded the internal target of +20%.
+- **Win rate** improved to 36% (internal target: 38%), approaching target.
+- **Enterprise segment** maintained its dominant revenue contribution at 59%
+  despite a growing SMB book of business.
+- The **East market** onboarding exceeded plan by 28% in its first three quarters.
+
+## How to Navigate This Report
+
+- **Chapter 2** describes the updated data sources and methodology for the
+  expanded five-region coverage.
+- **Chapter 3** presents detailed findings with year-over-year comparisons
+  and a new-market analysis.
+- The **Appendix** provides field definitions and the updated SQL extraction logic.
+- The **References** page lists all cited works.

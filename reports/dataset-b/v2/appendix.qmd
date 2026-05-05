@@ -1,0 +1,77 @@
+---
+title: "Appendix"
+---
+
+## A. CRM Field Definitions
+
+Unchanged from v1 with the addition of `territory` to support the East/West split.
+
+| Field | Source | Description |
+|-------|--------|-------------|
+| `opportunity_id` | Salesforce | Unique deal identifier |
+| `close_date` | Salesforce | Date the deal moved to Closed Won/Lost |
+| `amount` | Salesforce | Deal value in EUR (converted at close-date FX rate) |
+| `segment` | Salesforce | Account tier: Enterprise, Mid-Market, or SMB |
+| `region` | Salesforce | Derived from account billing country |
+| `territory` | Salesforce | Sub-region for East/West (added March 2024) |
+| `stage` | Salesforce | Current pipeline stage |
+| `owner_id` | Salesforce | Sales rep Salesforce user ID |
+| `quota_period` | Anaplan | Linked quota period from Anaplan *(new in v2)* |
+
+## B. SQL Extraction Query (FY 2024)
+
+```sql
+SELECT
+    o.opportunity_id,
+    a.account_name,
+    o.close_date,
+    o.amount,
+    o.segment,
+    o.region,
+    o.territory,
+    o.stage,
+    o.owner_id
+FROM
+    salesforce.opportunity   o
+JOIN
+    salesforce.account       a ON o.account_id = a.account_id
+WHERE
+    o.stage = 'Closed Won'
+    AND o.close_date BETWEEN '2024-01-01' AND '2024-12-31'
+    AND o.amount >= 1000
+    AND o.type != 'Partner Sourced'
+ORDER BY
+    o.close_date ASC;
+```
+
+## C. Revenue Reconciliation (FY 2024)
+
+| | Amount |
+|--|--------|
+| CRM Bookings (Salesforce, Closed Won) | €4,253,000 |
+| Less: CRM deals not yet invoiced | −€44,000 |
+| Plus: ERP invoices from prior-year deals | +€118,000 |
+| Less: Revenue from excluded deal types | −€127,000 |
+| **ERP-recognised revenue (this report)** | **€4,200,000** |
+| Unexplained gap | **€0** |
+
+## D. FX Rates Used
+
+All deal amounts were converted to EUR at the exchange rate on the close date.
+Annual average rates used for reference:
+
+| Currency | Annual Avg. Rate (vs EUR) |
+|----------|--------------------------|
+| GBP | 0.857 |
+| PLN | 4.31 |
+| USD | 1.082 |
+| CZK | 25.10 |
+
+## E. Multi-Year Deal Spreading
+
+Two multi-year contracts are included in FY 2024 figures on a straight-line basis:
+
+| Account | Total Contract Value | Contract Years | FY 2024 Portion |
+|---------|---------------------|----------------|----------------|
+| Alpha GmbH expansion | €1,260K | 3 | €420K |
+| Theta SRL | €530K | 2 | €265K |

@@ -1,0 +1,5 @@
+# Inherited by all files under reports/
+# Dataset-level and version-level _metadata.yml files add specifics on top of this.
+format:
+  html:
+    toc: true

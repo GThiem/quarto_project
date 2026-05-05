@@ -1,0 +1,153 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - site.js
+
+website:
+  title: "Data Reports"
+  description: "Versioned data reports portal"
+
+  search:
+    location: navbar
+    type: overlay
+
+  navbar:
+    background: primary
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Reports"
+        menu:
+          - text: "Dataset A — Customer Satisfaction"
+            href: reports/dataset-a/v2/chapter-1.qmd
+          - text: "Dataset B — Sales Performance"
+            href: reports/dataset-b/v2/chapter-1.qmd
+      - text: "Docs"
+        href: docs/example-doc.qmd
+
+  sidebar:
+    # ── Main sidebar (landing page + docs) ──────────────────────────────────
+    - id: main
+      title: "Data Reports"
+      style: docked
+      background: light
+      collapse-level: 1
+      contents:
+        - text: "Home"
+          href: index.qmd
+        - section: "Reports"
+          contents:
+            - text: "Dataset A — Customer Satisfaction"
+              href: reports/dataset-a/v2/chapter-1.qmd
+            - text: "Dataset B — Sales Performance"
+              href: reports/dataset-b/v2/chapter-1.qmd
+        - section: "Documentation"
+          contents:
+            - docs/example-doc.qmd
+
+    # ── Dataset A — v1 ──────────────────────────────────────────────────────
+    - id: dataset-a-v1
+      title: "Customer Satisfaction"
+      style: docked
+      background: light
+      collapse-level: 2
+      contents:
+        - text: "← All Reports"
+          href: index.qmd
+        - text: "↑ Switch to Latest (v2)"
+          href: reports/dataset-a/v2/chapter-1.qmd
+        - "---"
+        - section: "Customer Satisfaction — v1 (2023)"
+          contents:
+            - text: "Chapter 1: Executive Overview"
+              href: reports/dataset-a/v1/chapter-1.qmd
+            - text: "Chapter 2: Survey Methodology"
+              href: reports/dataset-a/v1/chapter-2.qmd
+            - text: "Chapter 3: Key Findings"
+              href: reports/dataset-a/v1/chapter-3.qmd
+            - text: "Appendix"
+              href: reports/dataset-a/v1/appendix.qmd
+            - text: "References"
+              href: reports/dataset-a/v1/references.qmd
+
+    # ── Dataset A — v2 (latest) ─────────────────────────────────────────────
+    - id: dataset-a-v2
+      title: "Customer Satisfaction"
+      style: docked
+      background: light
+      collapse-level: 2
+      contents:
+        - text: "← All Reports"
+          href: index.qmd
+        - "---"
+        - section: "Customer Satisfaction — v2 (2024, latest)"
+          contents:
+            - text: "Chapter 1: Executive Overview"
+              href: reports/dataset-a/v2/chapter-1.qmd
+            - text: "Chapter 2: Survey Methodology"
+              href: reports/dataset-a/v2/chapter-2.qmd
+            - text: "Chapter 3: Key Findings"
+              href: reports/dataset-a/v2/chapter-3.qmd
+            - text: "Appendix"
+              href: reports/dataset-a/v2/appendix.qmd
+            - text: "References"
+              href: reports/dataset-a/v2/references.qmd
+
+    # ── Dataset B — v1 ──────────────────────────────────────────────────────
+    - id: dataset-b-v1
+      title: "Sales Performance"
+      style: docked
+      background: light
+      collapse-level: 2
+      contents:
+        - text: "← All Reports"
+          href: index.qmd
+        - text: "↑ Switch to Latest (v2)"
+          href: reports/dataset-b/v2/chapter-1.qmd
+        - "---"
+        - section: "Sales Performance — v1 (2023)"
+          contents:
+            - text: "Chapter 1: Performance Summary"
+              href: reports/dataset-b/v1/chapter-1.qmd
+            - text: "Chapter 2: Data Sources & Methodology"
+              href: reports/dataset-b/v1/chapter-2.qmd
+            - text: "Chapter 3: Detailed Findings"
+              href: reports/dataset-b/v1/chapter-3.qmd
+            - text: "Appendix"
+              href: reports/dataset-b/v1/appendix.qmd
+            - text: "References"
+              href: reports/dataset-b/v1/references.qmd
+
+    # ── Dataset B — v2 (latest) ─────────────────────────────────────────────
+    - id: dataset-b-v2
+      title: "Sales Performance"
+      style: docked
+      background: light
+      collapse-level: 2
+      contents:
+        - text: "← All Reports"
+          href: index.qmd
+        - "---"
+        - section: "Sales Performance — v2 (2024, latest)"
+          contents:
+            - text: "Chapter 1: Performance Summary"
+              href: reports/dataset-b/v2/chapter-1.qmd
+            - text: "Chapter 2: Data Sources & Methodology"
+              href: reports/dataset-b/v2/chapter-2.qmd
+            - text: "Chapter 3: Detailed Findings"
+              href: reports/dataset-b/v2/chapter-3.qmd
+            - text: "Appendix"
+              href: reports/dataset-b/v2/appendix.qmd
+            - text: "References"
+              href: reports/dataset-b/v2/references.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    include-after-body:
+      - text: |
+          <script src="/site.js"></script>

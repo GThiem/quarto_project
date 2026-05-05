@@ -1,0 +1,8 @@
+# Inherited by all versions of Dataset B.
+# Sidebar and version switcher are set at the version level (_metadata.yml in v1/ and v2/).
+author: "Sales Intelligence Team"
+affiliation: "Acme Corp"
+dataset-id: "dataset-b"
+dataset-name: "Sales Performance"
+dataset-source: "CRM + ERP System Extract"
+dataset-latest-version: "v2"

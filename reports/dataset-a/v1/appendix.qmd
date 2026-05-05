@@ -1,0 +1,64 @@
+---
+title: "Appendix"
+---
+
+## A. Survey Instrument
+
+The following items were included in the 2023 Customer Satisfaction Survey.
+
+**Section 1 — Overall Satisfaction**
+
+> *How satisfied are you overall with Acme Corp's products and services?*
+> (1 = Very dissatisfied, 5 = Very satisfied)
+
+**Section 2 — Net Promoter Score**
+
+> *How likely are you to recommend Acme Corp to a colleague or peer?*
+> (0 = Not at all likely, 10 = Extremely likely)
+
+**Section 3 — Driver Items** *(1 = Very dissatisfied, 5 = Very satisfied)*
+
+| # | Item |
+|---|------|
+| 1 | Product reliability and uptime |
+| 2 | Customer support responsiveness |
+| 3 | Ease of use of the platform |
+| 4 | Fairness of pricing |
+| 5 | Onboarding and initial setup experience |
+| 6 | Quality of documentation |
+| 7 | Speed of delivery / provisioning |
+| 8 | Billing clarity and accuracy |
+| 9 | Feature completeness for your use case |
+| 10 | Value for money |
+| 11 | Communication from your account manager |
+| 12 | Issue resolution speed |
+| 13 | Platform performance |
+| 14 | Integration capability with other tools |
+| 15 | Overall trust in Acme Corp as a partner |
+
+## B. Full Frequency Tables
+
+### Overall Satisfaction by Segment
+
+| Score | Premium (n=201) | Standard (n=215) | Basic (n=84) | Total (n=500) |
+|-------|----------------|-----------------|--------------|---------------|
+| 5 | 38% | 22% | 18% | 27% |
+| 4 | 45% | 38% | 31% | 39% |
+| 3 | 12% | 28% | 33% | 24% |
+| 2 | 4% | 9% | 14% | 8% |
+| 1 | 1% | 3% | 4% | 2% |
+| **Mean** | **4.3** | **3.8** | **3.6** | **3.9** |
+
+## C. Weighting Model Parameters
+
+Post-stratification weights were computed to match the known population distribution
+of customers by segment and region. The effective sample size after weighting was
+438 (design effect: 1.14).
+
+## D. Data Quality Checks
+
+Responses were excluded if:
+
+- Completion time was under 90 seconds (speeders: n=12).
+- More than 30% of driver items were missing (n=5).
+- Duplicate submissions detected by IP address (n=3).
